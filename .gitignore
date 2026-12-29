@@ -1,0 +1,18 @@
+# API keys and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Large datasets
+data/processed/job_postings.csv
+data/raw/onet/work_context.csv

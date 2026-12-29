@@ -1,0 +1,31 @@
+SOC Code,Occupation,Skill,Candidate Rating,Occupation Skill Importance,Occupation Skill Level,Gap Priority,Gap Rank
+11-2011,Advertising and Promotions Managers,Active Listening,3.0,4.12,4.12,8.24,1.0
+11-2011,Advertising and Promotions Managers,Speaking,3.0,4.12,4.12,8.24,2.0
+11-2011,Advertising and Promotions Managers,Critical Thinking,3.0,3.88,4.12,7.76,3.0
+11-3121,Human Resources Managers,Active Listening,3.0,4.38,4.12,8.76,1.0
+11-3121,Human Resources Managers,Reading Comprehension,3.0,4.25,4.38,8.5,2.0
+11-3121,Human Resources Managers,Speaking,3.0,4.25,4.12,8.5,3.0
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",Active Listening,3.0,3.88,4.0,7.76,1.0
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",Critical Thinking,3.0,3.88,4.0,7.76,2.0
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",Reading Comprehension,3.0,3.75,4.25,7.5,3.0
+11-9032,"Education Administrators, Kindergarten through Secondary",Active Listening,3.0,4.88,5.0,9.76,1.0
+11-9032,"Education Administrators, Kindergarten through Secondary",Learning Strategies,3.0,4.88,5.0,9.76,2.0
+11-9032,"Education Administrators, Kindergarten through Secondary",Reading Comprehension,3.0,4.75,4.88,9.5,3.0
+11-9141,"Property, Real Estate, and Community Association Managers",Reading Comprehension,3.0,4.0,4.0,8.0,1.0
+11-9141,"Property, Real Estate, and Community Association Managers",Speaking,3.0,4.0,4.0,8.0,2.0
+11-9141,"Property, Real Estate, and Community Association Managers",Active Listening,3.0,3.88,4.0,7.76,3.0
+15-1243,Database Architects,Critical Thinking,3.0,3.88,3.88,7.76,1.0
+15-1243,Database Architects,Reading Comprehension,3.0,3.88,4.0600000000000005,7.76,2.0
+15-1243,Database Architects,Active Listening,3.0,3.5,3.685,7.0,3.0
+17-3025,Environmental Engineering Technologists and Technicians,Active Listening,3.0,3.88,4.0,7.76,1.0
+17-3025,Environmental Engineering Technologists and Technicians,Critical Thinking,3.0,3.88,4.0,7.76,2.0
+17-3025,Environmental Engineering Technologists and Technicians,Reading Comprehension,3.0,3.88,4.0,7.76,3.0
+47-2221,Structural Iron and Steel Workers,Active Listening,3.0,3.0,3.0,6.0,1.0
+47-2221,Structural Iron and Steel Workers,Critical Thinking,3.0,3.0,3.0,6.0,2.0
+47-2221,Structural Iron and Steel Workers,Monitoring,3.0,3.0,3.0,6.0,3.0
+53-7031,Dredge Operators,Critical Thinking,3.0,3.0,2.75,6.0,1.0
+53-7031,Dredge Operators,Active Listening,3.0,2.88,2.38,5.76,2.0
+53-7031,Dredge Operators,Monitoring,3.0,2.88,2.88,5.76,3.0
+53-7081,Refuse and Recyclable Material Collectors,Active Listening,3.0,2.88,2.5,5.76,1.0
+53-7081,Refuse and Recyclable Material Collectors,Speaking,3.0,2.88,2.0,5.76,2.0
+53-7081,Refuse and Recyclable Material Collectors,Critical Thinking,3.0,2.75,2.62,5.5,3.0

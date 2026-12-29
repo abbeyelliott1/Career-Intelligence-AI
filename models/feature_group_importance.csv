@@ -1,0 +1,761 @@
+Feature Group,Feature,Importance
+Skills only,Skill__Active Learning__Importance,0.049299690426718716
+Skills only,Skill__Active Learning__Level,0.04759917737864148
+Skills only,Skill__Active Listening__Importance,0.03954426772702194
+Skills only,Skill__Active Listening__Level,0.036798046836816575
+Skills only,Skill__Critical Thinking__Importance,0.043796379885940165
+Skills only,Skill__Critical Thinking__Level,0.04954234071430137
+Skills only,Skill__Learning Strategies__Importance,0.07059050483517483
+Skills only,Skill__Learning Strategies__Level,0.0747427038361606
+Skills only,Skill__Mathematics__Importance,0.04006709056419476
+Skills only,Skill__Mathematics__Level,0.044165981365924076
+Skills only,Skill__Monitoring__Importance,0.03346684492450948
+Skills only,Skill__Monitoring__Level,0.055756655636029974
+Skills only,Skill__Reading Comprehension__Importance,0.034284297394159814
+Skills only,Skill__Reading Comprehension__Level,0.046660200948974356
+Skills only,Skill__Science__Importance,0.07388607062603304
+Skills only,Skill__Science__Level,0.09051048749847726
+Skills only,Skill__Speaking__Importance,0.050904313947785544
+Skills only,Skill__Speaking__Level,0.047096537614230896
+Skills only,Skill__Writing__Importance,0.03298009638777077
+Skills only,Skill__Writing__Level,0.038308311451134426
+Abilities only,Ability__Arm-Hand Steadiness__Importance,0.00663398092152375
+Abilities only,Ability__Arm-Hand Steadiness__Level,0.007351310893437326
+Abilities only,Ability__Auditory Attention__Importance,0.00915453837634736
+Abilities only,Ability__Auditory Attention__Level,0.006624603647433031
+Abilities only,Ability__Category Flexibility__Importance,0.009722476171539391
+Abilities only,Ability__Category Flexibility__Level,0.013524135350067749
+Abilities only,Ability__Control Precision__Importance,0.00797099230420046
+Abilities only,Ability__Control Precision__Level,0.00727830756821616
+Abilities only,Ability__Deductive Reasoning__Importance,0.03144573003280202
+Abilities only,Ability__Deductive Reasoning__Level,0.021167521402817545
+Abilities only,Ability__Depth Perception__Importance,0.008323215688868329
+Abilities only,Ability__Depth Perception__Level,0.010196839904502002
+Abilities only,Ability__Dynamic Flexibility__Importance,0.003718554486144114
+Abilities only,Ability__Dynamic Flexibility__Level,0.0036924536665013247
+Abilities only,Ability__Dynamic Strength__Importance,0.006608580247248801
+Abilities only,Ability__Dynamic Strength__Level,0.0077965619614125126
+Abilities only,Ability__Explosive Strength__Importance,0.00455978880853578
+Abilities only,Ability__Explosive Strength__Level,0.0073381050129272575
+Abilities only,Ability__Extent Flexibility__Importance,0.00766037356879066
+Abilities only,Ability__Extent Flexibility__Level,0.010186093073293205
+Abilities only,Ability__Far Vision__Importance,0.00921462907392762
+Abilities only,Ability__Far Vision__Level,0.009091595650793462
+Abilities only,Ability__Finger Dexterity__Importance,0.007003805567931194
+Abilities only,Ability__Finger Dexterity__Level,0.007833066084206301
+Abilities only,Ability__Flexibility of Closure__Importance,0.011490319129470983
+Abilities only,Ability__Flexibility of Closure__Level,0.013018505014576302
+Abilities only,Ability__Fluency of Ideas__Importance,0.0074650250681685855
+Abilities only,Ability__Fluency of Ideas__Level,0.01657199175216839
+Abilities only,Ability__Glare Sensitivity__Importance,0.004822956194939431
+Abilities only,Ability__Glare Sensitivity__Level,0.005516849725985578
+Abilities only,Ability__Gross Body Coordination__Importance,0.00737208088989231
+Abilities only,Ability__Gross Body Coordination__Level,0.007295912131308806
+Abilities only,Ability__Gross Body Equilibrium__Importance,0.00965944321879974
+Abilities only,Ability__Gross Body Equilibrium__Level,0.007286101286314143
+Abilities only,Ability__Hearing Sensitivity__Importance,0.007412051177804038
+Abilities only,Ability__Hearing Sensitivity__Level,0.00841453691212663
+Abilities only,Ability__Inductive Reasoning__Importance,0.017983996273520365
+Abilities only,Ability__Inductive Reasoning__Level,0.01900693069750923
+Abilities only,Ability__Information Ordering__Importance,0.007759208173277478
+Abilities only,Ability__Information Ordering__Level,0.014315112689309692
+Abilities only,Ability__Manual Dexterity__Importance,0.00718120951423885
+Abilities only,Ability__Manual Dexterity__Level,0.008505351818520596
+Abilities only,Ability__Mathematical Reasoning__Importance,0.00852588678428902
+Abilities only,Ability__Mathematical Reasoning__Level,0.009195682066094429
+Abilities only,Ability__Memorization__Importance,0.009025802676701975
+Abilities only,Ability__Memorization__Level,0.012098756064766788
+Abilities only,Ability__Multilimb Coordination__Importance,0.00657750331171509
+Abilities only,Ability__Multilimb Coordination__Level,0.006878510371947357
+Abilities only,Ability__Near Vision__Importance,0.009173624489358793
+Abilities only,Ability__Near Vision__Level,0.008236388571624828
+Abilities only,Ability__Night Vision__Importance,0.004021689275606668
+Abilities only,Ability__Night Vision__Level,0.007126798742087203
+Abilities only,Ability__Number Facility__Importance,0.007543599569370114
+Abilities only,Ability__Number Facility__Level,0.007682303086616319
+Abilities only,Ability__Oral Comprehension__Importance,0.012354148827816085
+Abilities only,Ability__Oral Comprehension__Level,0.01590904230355811
+Abilities only,Ability__Oral Expression__Importance,0.016017781992367554
+Abilities only,Ability__Oral Expression__Level,0.014975533759548345
+Abilities only,Ability__Originality__Importance,0.008875004916451112
+Abilities only,Ability__Originality__Level,0.014890595227293548
+Abilities only,Ability__Perceptual Speed__Importance,0.01578742272766728
+Abilities only,Ability__Perceptual Speed__Level,0.01323922450107113
+Abilities only,Ability__Peripheral Vision__Importance,0.0035201702261563467
+Abilities only,Ability__Peripheral Vision__Level,0.00562802644280409
+Abilities only,Ability__Problem Sensitivity__Importance,0.0207434944182559
+Abilities only,Ability__Problem Sensitivity__Level,0.031236919138264624
+Abilities only,Ability__Rate Control__Importance,0.01241846796655097
+Abilities only,Ability__Rate Control__Level,0.009190564045407417
+Abilities only,Ability__Reaction Time__Importance,0.008038155096986948
+Abilities only,Ability__Reaction Time__Level,0.008001920933978505
+Abilities only,Ability__Response Orientation__Importance,0.004950829040224053
+Abilities only,Ability__Response Orientation__Level,0.005952875733884883
+Abilities only,Ability__Selective Attention__Importance,0.006058462683026043
+Abilities only,Ability__Selective Attention__Level,0.006378356951103432
+Abilities only,Ability__Sound Localization__Importance,0.0045064130700728944
+Abilities only,Ability__Sound Localization__Level,0.006145558087706418
+Abilities only,Ability__Spatial Orientation__Importance,0.007826378887003833
+Abilities only,Ability__Spatial Orientation__Level,0.010968175606113727
+Abilities only,Ability__Speech Clarity__Importance,0.009189312977415562
+Abilities only,Ability__Speech Clarity__Level,0.012683552908825942
+Abilities only,Ability__Speech Recognition__Importance,0.007392137950681913
+Abilities only,Ability__Speech Recognition__Level,0.008161783322208743
+Abilities only,Ability__Speed of Closure__Importance,0.009358853921303837
+Abilities only,Ability__Speed of Closure__Level,0.009452066312926192
+Abilities only,Ability__Speed of Limb Movement__Importance,0.005361065308608529
+Abilities only,Ability__Speed of Limb Movement__Level,0.006167150869231941
+Abilities only,Ability__Stamina__Importance,0.00648703691284007
+Abilities only,Ability__Stamina__Level,0.009813248274902585
+Abilities only,Ability__Static Strength__Importance,0.004363664292415219
+Abilities only,Ability__Static Strength__Level,0.007492853696745136
+Abilities only,Ability__Time Sharing__Importance,0.010942206914615846
+Abilities only,Ability__Time Sharing__Level,0.009565531296638513
+Abilities only,Ability__Trunk Strength__Importance,0.0073004518932028644
+Abilities only,Ability__Trunk Strength__Level,0.008801587813032889
+Abilities only,Ability__Visual Color Discrimination__Importance,0.006608867660577621
+Abilities only,Ability__Visual Color Discrimination__Level,0.012369679649836767
+Abilities only,Ability__Visualization__Importance,0.007593205564267403
+Abilities only,Ability__Visualization__Level,0.008751441801516196
+Abilities only,Ability__Wrist-Finger Speed__Importance,0.007426441376700167
+Abilities only,Ability__Wrist-Finger Speed__Level,0.009552679940896872
+Abilities only,Ability__Written Comprehension__Importance,0.007171005769145733
+Abilities only,Ability__Written Comprehension__Level,0.014934585840507397
+Abilities only,Ability__Written Expression__Importance,0.013331788695650063
+Abilities only,Ability__Written Expression__Level,0.01485289031041565
+Knowledge only,Knowledge__Administration and Management__Importance,0.012929847077847256
+Knowledge only,Knowledge__Administration and Management__Level,0.016928439544780103
+Knowledge only,Knowledge__Administrative__Importance,0.012563281215091858
+Knowledge only,Knowledge__Administrative__Level,0.013016935796543163
+Knowledge only,Knowledge__Biology__Importance,0.03969249349112262
+Knowledge only,Knowledge__Biology__Level,0.037782115625227444
+Knowledge only,Knowledge__Building and Construction__Importance,0.009629791484323214
+Knowledge only,Knowledge__Building and Construction__Level,0.009978981893650096
+Knowledge only,Knowledge__Chemistry__Importance,0.015475692545595159
+Knowledge only,Knowledge__Chemistry__Level,0.016623704743159797
+Knowledge only,Knowledge__Communications and Media__Importance,0.012271038951067643
+Knowledge only,Knowledge__Communications and Media__Level,0.013751741625987982
+Knowledge only,Knowledge__Computers and Electronics__Importance,0.011590726323492676
+Knowledge only,Knowledge__Computers and Electronics__Level,0.012601635812070276
+Knowledge only,Knowledge__Customer and Personal Service__Importance,0.014245704311905371
+Knowledge only,Knowledge__Customer and Personal Service__Level,0.012604073152564947
+Knowledge only,Knowledge__Design__Importance,0.010964059781180223
+Knowledge only,Knowledge__Design__Level,0.01018689530721966
+Knowledge only,Knowledge__Economics and Accounting__Importance,0.011042814240378842
+Knowledge only,Knowledge__Economics and Accounting__Level,0.014112358097648338
+Knowledge only,Knowledge__Education and Training__Importance,0.015229279337045277
+Knowledge only,Knowledge__Education and Training__Level,0.018291840517476357
+Knowledge only,Knowledge__Engineering and Technology__Importance,0.010061469098486257
+Knowledge only,Knowledge__Engineering and Technology__Level,0.009997857602066108
+Knowledge only,Knowledge__English Language__Importance,0.021278074152341328
+Knowledge only,Knowledge__English Language__Level,0.01733583502349565
+Knowledge only,Knowledge__Fine Arts__Importance,0.012357130883438204
+Knowledge only,Knowledge__Fine Arts__Level,0.013742127239097639
+Knowledge only,Knowledge__Food Production__Importance,0.010571623539294733
+Knowledge only,Knowledge__Food Production__Level,0.010794486236528457
+Knowledge only,Knowledge__Foreign Language__Importance,0.012572915144189421
+Knowledge only,Knowledge__Foreign Language__Level,0.011779906953096223
+Knowledge only,Knowledge__Geography__Importance,0.015346122318652868
+Knowledge only,Knowledge__Geography__Level,0.015257509172103499
+Knowledge only,Knowledge__History and Archeology__Importance,0.015304688559027385
+Knowledge only,Knowledge__History and Archeology__Level,0.01639031471277603
+Knowledge only,Knowledge__Law and Government__Importance,0.01245191413372864
+Knowledge only,Knowledge__Law and Government__Level,0.017462237619902753
+Knowledge only,Knowledge__Mathematics__Importance,0.010934137347174277
+Knowledge only,Knowledge__Mathematics__Level,0.014965087017605017
+Knowledge only,Knowledge__Mechanical__Importance,0.010355954158593271
+Knowledge only,Knowledge__Mechanical__Level,0.009053063599619023
+Knowledge only,Knowledge__Medicine and Dentistry__Importance,0.03541063913807486
+Knowledge only,Knowledge__Medicine and Dentistry__Level,0.03376698304401947
+Knowledge only,Knowledge__Personnel and Human Resources__Importance,0.016118988558929855
+Knowledge only,Knowledge__Personnel and Human Resources__Level,0.027872650704369454
+Knowledge only,Knowledge__Philosophy and Theology__Importance,0.013585408678839646
+Knowledge only,Knowledge__Philosophy and Theology__Level,0.015142871710891596
+Knowledge only,Knowledge__Physics__Importance,0.013186585420386983
+Knowledge only,Knowledge__Physics__Level,0.01612074962021917
+Knowledge only,Knowledge__Production and Processing__Importance,0.015333695297105453
+Knowledge only,Knowledge__Production and Processing__Level,0.01375769659803276
+Knowledge only,Knowledge__Psychology__Importance,0.01102660637167911
+Knowledge only,Knowledge__Psychology__Level,0.016362692372717858
+Knowledge only,Knowledge__Public Safety and Security__Importance,0.012594435142977891
+Knowledge only,Knowledge__Public Safety and Security__Level,0.010142575925103172
+Knowledge only,Knowledge__Sales and Marketing__Importance,0.010155284225384
+Knowledge only,Knowledge__Sales and Marketing__Level,0.012177689302155403
+Knowledge only,Knowledge__Sociology and Anthropology__Importance,0.011834785852919442
+Knowledge only,Knowledge__Sociology and Anthropology__Level,0.018007373967482324
+Knowledge only,Knowledge__Telecommunications__Importance,0.010923993982998164
+Knowledge only,Knowledge__Telecommunications__Level,0.01067962831277239
+Knowledge only,Knowledge__Therapy and Counseling__Importance,0.014235836491487313
+Knowledge only,Knowledge__Therapy and Counseling__Level,0.02056163215620418
+Knowledge only,Knowledge__Transportation__Importance,0.016924256620585106
+Knowledge only,Knowledge__Transportation__Level,0.014551035118069435
+Skills + abilities,Skill__Active Learning__Importance,0.009181224271106968
+Skills + abilities,Skill__Active Learning__Level,0.01127330604173093
+Skills + abilities,Skill__Active Listening__Importance,0.006530933621222411
+Skills + abilities,Skill__Active Listening__Level,0.008334372346940944
+Skills + abilities,Skill__Critical Thinking__Importance,0.011589578692306932
+Skills + abilities,Skill__Critical Thinking__Level,0.009739954714108406
+Skills + abilities,Skill__Learning Strategies__Importance,0.01928123045774889
+Skills + abilities,Skill__Learning Strategies__Level,0.018698177231037595
+Skills + abilities,Skill__Mathematics__Importance,0.006906549222090998
+Skills + abilities,Skill__Mathematics__Level,0.006566211068538222
+Skills + abilities,Skill__Monitoring__Importance,0.006031324048282849
+Skills + abilities,Skill__Monitoring__Level,0.011711152723683171
+Skills + abilities,Skill__Reading Comprehension__Importance,0.0041685487953416695
+Skills + abilities,Skill__Reading Comprehension__Level,0.008980775107764545
+Skills + abilities,Skill__Science__Importance,0.02357537012732488
+Skills + abilities,Skill__Science__Level,0.023255433130981315
+Skills + abilities,Skill__Speaking__Importance,0.010972063652288635
+Skills + abilities,Skill__Speaking__Level,0.010730886661652608
+Skills + abilities,Skill__Writing__Importance,0.006263358575639201
+Skills + abilities,Skill__Writing__Level,0.007235586873819116
+Skills + abilities,Ability__Arm-Hand Steadiness__Importance,0.005508285916870002
+Skills + abilities,Ability__Arm-Hand Steadiness__Level,0.005551788226524366
+Skills + abilities,Ability__Auditory Attention__Importance,0.007433485227711264
+Skills + abilities,Ability__Auditory Attention__Level,0.00559627354901415
+Skills + abilities,Ability__Category Flexibility__Importance,0.007554785758000709
+Skills + abilities,Ability__Category Flexibility__Level,0.008530758220570136
+Skills + abilities,Ability__Control Precision__Importance,0.00503433544701861
+Skills + abilities,Ability__Control Precision__Level,0.005526909281234273
+Skills + abilities,Ability__Deductive Reasoning__Importance,0.02314280175381476
+Skills + abilities,Ability__Deductive Reasoning__Level,0.012648950477813737
+Skills + abilities,Ability__Depth Perception__Importance,0.007593578464033934
+Skills + abilities,Ability__Depth Perception__Level,0.008054854669325089
+Skills + abilities,Ability__Dynamic Flexibility__Importance,0.00379618232253743
+Skills + abilities,Ability__Dynamic Flexibility__Level,0.003921349669753865
+Skills + abilities,Ability__Dynamic Strength__Importance,0.005017478975358989
+Skills + abilities,Ability__Dynamic Strength__Level,0.005319495449996552
+Skills + abilities,Ability__Explosive Strength__Importance,0.00458561337076314
+Skills + abilities,Ability__Explosive Strength__Level,0.004788768552587452
+Skills + abilities,Ability__Extent Flexibility__Importance,0.0063415284498033
+Skills + abilities,Ability__Extent Flexibility__Level,0.009026364948370037
+Skills + abilities,Ability__Far Vision__Importance,0.006836876231484923
+Skills + abilities,Ability__Far Vision__Level,0.007357017875444744
+Skills + abilities,Ability__Finger Dexterity__Importance,0.004788153597305971
+Skills + abilities,Ability__Finger Dexterity__Level,0.006446589507757972
+Skills + abilities,Ability__Flexibility of Closure__Importance,0.00814033677783403
+Skills + abilities,Ability__Flexibility of Closure__Level,0.011263915918030316
+Skills + abilities,Ability__Fluency of Ideas__Importance,0.007679450687629631
+Skills + abilities,Ability__Fluency of Ideas__Level,0.010572938244516626
+Skills + abilities,Ability__Glare Sensitivity__Importance,0.004821619846588267
+Skills + abilities,Ability__Glare Sensitivity__Level,0.004335537025590054
+Skills + abilities,Ability__Gross Body Coordination__Importance,0.009077437453703412
+Skills + abilities,Ability__Gross Body Coordination__Level,0.005974684590904709
+Skills + abilities,Ability__Gross Body Equilibrium__Importance,0.010082182780244848
+Skills + abilities,Ability__Gross Body Equilibrium__Level,0.007385212782035725
+Skills + abilities,Ability__Hearing Sensitivity__Importance,0.008162690533347316
+Skills + abilities,Ability__Hearing Sensitivity__Level,0.008952176112398536
+Skills + abilities,Ability__Inductive Reasoning__Importance,0.014026976935598717
+Skills + abilities,Ability__Inductive Reasoning__Level,0.01691844163503644
+Skills + abilities,Ability__Information Ordering__Importance,0.007928307623076357
+Skills + abilities,Ability__Information Ordering__Level,0.010887954165854535
+Skills + abilities,Ability__Manual Dexterity__Importance,0.005170116185785954
+Skills + abilities,Ability__Manual Dexterity__Level,0.007396842558371353
+Skills + abilities,Ability__Mathematical Reasoning__Importance,0.00563033890581335
+Skills + abilities,Ability__Mathematical Reasoning__Level,0.005500954817726932
+Skills + abilities,Ability__Memorization__Importance,0.0059226223239290075
+Skills + abilities,Ability__Memorization__Level,0.006951220705398026
+Skills + abilities,Ability__Multilimb Coordination__Importance,0.005603778772574533
+Skills + abilities,Ability__Multilimb Coordination__Level,0.006043840782319441
+Skills + abilities,Ability__Near Vision__Importance,0.008642600617535467
+Skills + abilities,Ability__Near Vision__Level,0.005162031572786404
+Skills + abilities,Ability__Night Vision__Importance,0.003263709328246815
+Skills + abilities,Ability__Night Vision__Level,0.006450836888413887
+Skills + abilities,Ability__Number Facility__Importance,0.004517829091991146
+Skills + abilities,Ability__Number Facility__Level,0.006033305374212035
+Skills + abilities,Ability__Oral Comprehension__Importance,0.007010661217250056
+Skills + abilities,Ability__Oral Comprehension__Level,0.011930406865005828
+Skills + abilities,Ability__Oral Expression__Importance,0.009748354942427085
+Skills + abilities,Ability__Oral Expression__Level,0.008526383285963494
+Skills + abilities,Ability__Originality__Importance,0.0059342883472964895
+Skills + abilities,Ability__Originality__Level,0.009577163607434548
+Skills + abilities,Ability__Perceptual Speed__Importance,0.014915462052419271
+Skills + abilities,Ability__Perceptual Speed__Level,0.010277812621005673
+Skills + abilities,Ability__Peripheral Vision__Importance,0.0035251789620691525
+Skills + abilities,Ability__Peripheral Vision__Level,0.004230009629051672
+Skills + abilities,Ability__Problem Sensitivity__Importance,0.013720676468265311
+Skills + abilities,Ability__Problem Sensitivity__Level,0.02369950489964734
+Skills + abilities,Ability__Rate Control__Importance,0.00952499150252874
+Skills + abilities,Ability__Rate Control__Level,0.008034114313013766
+Skills + abilities,Ability__Reaction Time__Importance,0.004490920120494962
+Skills + abilities,Ability__Reaction Time__Level,0.006100792543382773
+Skills + abilities,Ability__Response Orientation__Importance,0.0035681210747508458
+Skills + abilities,Ability__Response Orientation__Level,0.00669076014776393
+Skills + abilities,Ability__Selective Attention__Importance,0.004408363002612447
+Skills + abilities,Ability__Selective Attention__Level,0.006798480649614545
+Skills + abilities,Ability__Sound Localization__Importance,0.004920979946512466
+Skills + abilities,Ability__Sound Localization__Level,0.006938612993566334
+Skills + abilities,Ability__Spatial Orientation__Importance,0.005876375127560812
+Skills + abilities,Ability__Spatial Orientation__Level,0.008489410757699751
+Skills + abilities,Ability__Speech Clarity__Importance,0.006490883106914188
+Skills + abilities,Ability__Speech Clarity__Level,0.010011688964560339
+Skills + abilities,Ability__Speech Recognition__Importance,0.005019609920154088
+Skills + abilities,Ability__Speech Recognition__Level,0.006752908305594801
+Skills + abilities,Ability__Speed of Closure__Importance,0.007363793547229818
+Skills + abilities,Ability__Speed of Closure__Level,0.00898766631853872
+Skills + abilities,Ability__Speed of Limb Movement__Importance,0.003901277786961743
+Skills + abilities,Ability__Speed of Limb Movement__Level,0.005572926677394966
+Skills + abilities,Ability__Stamina__Importance,0.008214164582292875
+Skills + abilities,Ability__Stamina__Level,0.008169708003951474
+Skills + abilities,Ability__Static Strength__Importance,0.004219983417938703
+Skills + abilities,Ability__Static Strength__Level,0.006122236405334332
+Skills + abilities,Ability__Time Sharing__Importance,0.009720849476994352
+Skills + abilities,Ability__Time Sharing__Level,0.00734082272268186
+Skills + abilities,Ability__Trunk Strength__Importance,0.006501106760165193
+Skills + abilities,Ability__Trunk Strength__Level,0.005400722068367849
+Skills + abilities,Ability__Visual Color Discrimination__Importance,0.0054100943471854365
+Skills + abilities,Ability__Visual Color Discrimination__Level,0.01094761938915589
+Skills + abilities,Ability__Visualization__Importance,0.005173719972928099
+Skills + abilities,Ability__Visualization__Level,0.0065047113713445955
+Skills + abilities,Ability__Wrist-Finger Speed__Importance,0.0049167365876138566
+Skills + abilities,Ability__Wrist-Finger Speed__Level,0.007571111962646842
+Skills + abilities,Ability__Written Comprehension__Importance,0.004844300428998243
+Skills + abilities,Ability__Written Comprehension__Level,0.007833704035379805
+Skills + abilities,Ability__Written Expression__Importance,0.007437346330707175
+Skills + abilities,Ability__Written Expression__Level,0.010704328087427903
+Skills + knowledge,Skill__Active Learning__Importance,0.012182718911346032
+Skills + knowledge,Skill__Active Learning__Level,0.010908511881928706
+Skills + knowledge,Skill__Active Listening__Importance,0.007684346472275664
+Skills + knowledge,Skill__Active Listening__Level,0.00809136268557015
+Skills + knowledge,Skill__Critical Thinking__Importance,0.013312676603309351
+Skills + knowledge,Skill__Critical Thinking__Level,0.01387233576875274
+Skills + knowledge,Skill__Learning Strategies__Importance,0.02167484710564952
+Skills + knowledge,Skill__Learning Strategies__Level,0.018001431703473934
+Skills + knowledge,Skill__Mathematics__Importance,0.0070717118948757565
+Skills + knowledge,Skill__Mathematics__Level,0.007333739583976251
+Skills + knowledge,Skill__Monitoring__Importance,0.004674295681810989
+Skills + knowledge,Skill__Monitoring__Level,0.015421445317670186
+Skills + knowledge,Skill__Reading Comprehension__Importance,0.007610600975681033
+Skills + knowledge,Skill__Reading Comprehension__Level,0.009951561571875885
+Skills + knowledge,Skill__Science__Importance,0.020170851137003606
+Skills + knowledge,Skill__Science__Level,0.024800051411937977
+Skills + knowledge,Skill__Speaking__Importance,0.012432737380177259
+Skills + knowledge,Skill__Speaking__Level,0.009960865730056435
+Skills + knowledge,Skill__Writing__Importance,0.006584963857109868
+Skills + knowledge,Skill__Writing__Level,0.009132124471026334
+Skills + knowledge,Knowledge__Administration and Management__Importance,0.009761746116350606
+Skills + knowledge,Knowledge__Administration and Management__Level,0.009365105146352137
+Skills + knowledge,Knowledge__Administrative__Importance,0.010687667361758262
+Skills + knowledge,Knowledge__Administrative__Level,0.011902957872214211
+Skills + knowledge,Knowledge__Biology__Importance,0.02666875093733843
+Skills + knowledge,Knowledge__Biology__Level,0.02643154155281129
+Skills + knowledge,Knowledge__Building and Construction__Importance,0.01008701754901491
+Skills + knowledge,Knowledge__Building and Construction__Level,0.008448855163903712
+Skills + knowledge,Knowledge__Chemistry__Importance,0.009851232351087093
+Skills + knowledge,Knowledge__Chemistry__Level,0.011994982139158946
+Skills + knowledge,Knowledge__Communications and Media__Importance,0.010217208499022929
+Skills + knowledge,Knowledge__Communications and Media__Level,0.010983095766452556
+Skills + knowledge,Knowledge__Computers and Electronics__Importance,0.010301359795003297
+Skills + knowledge,Knowledge__Computers and Electronics__Level,0.008328891798181208
+Skills + knowledge,Knowledge__Customer and Personal Service__Importance,0.012270951023846012
+Skills + knowledge,Knowledge__Customer and Personal Service__Level,0.010525996432625445
+Skills + knowledge,Knowledge__Design__Importance,0.007363122257634597
+Skills + knowledge,Knowledge__Design__Level,0.007328870485529107
+Skills + knowledge,Knowledge__Economics and Accounting__Importance,0.007423753402454651
+Skills + knowledge,Knowledge__Economics and Accounting__Level,0.011613895707413528
+Skills + knowledge,Knowledge__Education and Training__Importance,0.013572149325421577
+Skills + knowledge,Knowledge__Education and Training__Level,0.011279442352528089
+Skills + knowledge,Knowledge__Engineering and Technology__Importance,0.006858535175684355
+Skills + knowledge,Knowledge__Engineering and Technology__Level,0.006384212155337296
+Skills + knowledge,Knowledge__English Language__Importance,0.01658148085482455
+Skills + knowledge,Knowledge__English Language__Level,0.012662878611448644
+Skills + knowledge,Knowledge__Fine Arts__Importance,0.011294882894480121
+Skills + knowledge,Knowledge__Fine Arts__Level,0.012465813670049827
+Skills + knowledge,Knowledge__Food Production__Importance,0.008376277296240062
+Skills + knowledge,Knowledge__Food Production__Level,0.010432019405618592
+Skills + knowledge,Knowledge__Foreign Language__Importance,0.008748201160648223
+Skills + knowledge,Knowledge__Foreign Language__Level,0.008941545845869375
+Skills + knowledge,Knowledge__Geography__Importance,0.012679258152345638
+Skills + knowledge,Knowledge__Geography__Level,0.012660246079499594
+Skills + knowledge,Knowledge__History and Archeology__Importance,0.015444365983471474
+Skills + knowledge,Knowledge__History and Archeology__Level,0.015030715543850002
+Skills + knowledge,Knowledge__Law and Government__Importance,0.012409557467098042
+Skills + knowledge,Knowledge__Law and Government__Level,0.011288110993458868
+Skills + knowledge,Knowledge__Mathematics__Importance,0.008040422045211208
+Skills + knowledge,Knowledge__Mathematics__Level,0.007230177956510128
+Skills + knowledge,Knowledge__Mechanical__Importance,0.008063867042089919
+Skills + knowledge,Knowledge__Mechanical__Level,0.006392575445598188
+Skills + knowledge,Knowledge__Medicine and Dentistry__Importance,0.02428585488968803
+Skills + knowledge,Knowledge__Medicine and Dentistry__Level,0.025293702155919726
+Skills + knowledge,Knowledge__Personnel and Human Resources__Importance,0.011437947085843735
+Skills + knowledge,Knowledge__Personnel and Human Resources__Level,0.018680459492347753
+Skills + knowledge,Knowledge__Philosophy and Theology__Importance,0.011680124111258834
+Skills + knowledge,Knowledge__Philosophy and Theology__Level,0.012106963032740302
+Skills + knowledge,Knowledge__Physics__Importance,0.00895169949395076
+Skills + knowledge,Knowledge__Physics__Level,0.008457990134768622
+Skills + knowledge,Knowledge__Production and Processing__Importance,0.009456308402973406
+Skills + knowledge,Knowledge__Production and Processing__Level,0.009376068272059172
+Skills + knowledge,Knowledge__Psychology__Importance,0.009607321112648792
+Skills + knowledge,Knowledge__Psychology__Level,0.010812915152063876
+Skills + knowledge,Knowledge__Public Safety and Security__Importance,0.011371000013815696
+Skills + knowledge,Knowledge__Public Safety and Security__Level,0.008885118562433332
+Skills + knowledge,Knowledge__Sales and Marketing__Importance,0.008789363955501343
+Skills + knowledge,Knowledge__Sales and Marketing__Level,0.010054281827062911
+Skills + knowledge,Knowledge__Sociology and Anthropology__Importance,0.009052464359286593
+Skills + knowledge,Knowledge__Sociology and Anthropology__Level,0.012421403966054739
+Skills + knowledge,Knowledge__Telecommunications__Importance,0.008509320752171872
+Skills + knowledge,Knowledge__Telecommunications__Level,0.007742120334913096
+Skills + knowledge,Knowledge__Therapy and Counseling__Importance,0.0132989884761933
+Skills + knowledge,Knowledge__Therapy and Counseling__Level,0.015090801806240535
+Skills + knowledge,Knowledge__Transportation__Importance,0.011764586178463269
+Skills + knowledge,Knowledge__Transportation__Level,0.013606279470655841
+Abilities + knowledge,Ability__Arm-Hand Steadiness__Importance,0.002544192715900327
+Abilities + knowledge,Ability__Arm-Hand Steadiness__Level,0.0032325864896361176
+Abilities + knowledge,Ability__Auditory Attention__Importance,0.0029713319574247304
+Abilities + knowledge,Ability__Auditory Attention__Level,0.0024675438649324217
+Abilities + knowledge,Ability__Category Flexibility__Importance,0.0038919574782979604
+Abilities + knowledge,Ability__Category Flexibility__Level,0.00656210481163478
+Abilities + knowledge,Ability__Control Precision__Importance,0.002845232612927168
+Abilities + knowledge,Ability__Control Precision__Level,0.0024844131703850845
+Abilities + knowledge,Ability__Deductive Reasoning__Importance,0.017081703013635836
+Abilities + knowledge,Ability__Deductive Reasoning__Level,0.012198475921182846
+Abilities + knowledge,Ability__Depth Perception__Importance,0.0036072500413713918
+Abilities + knowledge,Ability__Depth Perception__Level,0.0048124089493636205
+Abilities + knowledge,Ability__Dynamic Flexibility__Importance,0.0021948516131765736
+Abilities + knowledge,Ability__Dynamic Flexibility__Level,0.002744020553408473
+Abilities + knowledge,Ability__Dynamic Strength__Importance,0.002296332697556225
+Abilities + knowledge,Ability__Dynamic Strength__Level,0.0026408057352929424
+Abilities + knowledge,Ability__Explosive Strength__Importance,0.0018306031722872573
+Abilities + knowledge,Ability__Explosive Strength__Level,0.002505908487636185
+Abilities + knowledge,Ability__Extent Flexibility__Importance,0.002759509927095263
+Abilities + knowledge,Ability__Extent Flexibility__Level,0.004796527858994349
+Abilities + knowledge,Ability__Far Vision__Importance,0.0033474424623323247
+Abilities + knowledge,Ability__Far Vision__Level,0.0037206227897160354
+Abilities + knowledge,Ability__Finger Dexterity__Importance,0.003000529586956964
+Abilities + knowledge,Ability__Finger Dexterity__Level,0.0038163387432165585
+Abilities + knowledge,Ability__Flexibility of Closure__Importance,0.005245741194937849
+Abilities + knowledge,Ability__Flexibility of Closure__Level,0.005459902133528385
+Abilities + knowledge,Ability__Fluency of Ideas__Importance,0.005175933493884598
+Abilities + knowledge,Ability__Fluency of Ideas__Level,0.007891811102220543
+Abilities + knowledge,Ability__Glare Sensitivity__Importance,0.002788092697524212
+Abilities + knowledge,Ability__Glare Sensitivity__Level,0.0031290478737215992
+Abilities + knowledge,Ability__Gross Body Coordination__Importance,0.005214823467430603
+Abilities + knowledge,Ability__Gross Body Coordination__Level,0.0028867872803133125
+Abilities + knowledge,Ability__Gross Body Equilibrium__Importance,0.002999870046922703
+Abilities + knowledge,Ability__Gross Body Equilibrium__Level,0.003838146520473056
+Abilities + knowledge,Ability__Hearing Sensitivity__Importance,0.003982264219027744
+Abilities + knowledge,Ability__Hearing Sensitivity__Level,0.005016967171177225
+Abilities + knowledge,Ability__Inductive Reasoning__Importance,0.017890434604866546
+Abilities + knowledge,Ability__Inductive Reasoning__Level,0.01269941679409227
+Abilities + knowledge,Ability__Information Ordering__Importance,0.0048003821743260915
+Abilities + knowledge,Ability__Information Ordering__Level,0.012014788633130614
+Abilities + knowledge,Ability__Manual Dexterity__Importance,0.0030187091281323056
+Abilities + knowledge,Ability__Manual Dexterity__Level,0.0023086136188468997
+Abilities + knowledge,Ability__Mathematical Reasoning__Importance,0.0032737517957075473
+Abilities + knowledge,Ability__Mathematical Reasoning__Level,0.002835392256331519
+Abilities + knowledge,Ability__Memorization__Importance,0.004071659764157514
+Abilities + knowledge,Ability__Memorization__Level,0.005710337759019394
+Abilities + knowledge,Ability__Multilimb Coordination__Importance,0.003431002169669833
+Abilities + knowledge,Ability__Multilimb Coordination__Level,0.0032521796565123844
+Abilities + knowledge,Ability__Near Vision__Importance,0.004727751634846135
+Abilities + knowledge,Ability__Near Vision__Level,0.0033738109085304138
+Abilities + knowledge,Ability__Night Vision__Importance,0.0021224458463514405
+Abilities + knowledge,Ability__Night Vision__Level,0.004112076372688532
+Abilities + knowledge,Ability__Number Facility__Importance,0.002944708726816437
+Abilities + knowledge,Ability__Number Facility__Level,0.004397904279446113
+Abilities + knowledge,Ability__Oral Comprehension__Importance,0.005071042342931414
+Abilities + knowledge,Ability__Oral Comprehension__Level,0.009631888281928676
+Abilities + knowledge,Ability__Oral Expression__Importance,0.005792817487545271
+Abilities + knowledge,Ability__Oral Expression__Level,0.007832372908267108
+Abilities + knowledge,Ability__Originality__Importance,0.006620452102261995
+Abilities + knowledge,Ability__Originality__Level,0.008321036041683912
+Abilities + knowledge,Ability__Perceptual Speed__Importance,0.007091807260982773
+Abilities + knowledge,Ability__Perceptual Speed__Level,0.005614405050847424
+Abilities + knowledge,Ability__Peripheral Vision__Importance,0.0014654739123628252
+Abilities + knowledge,Ability__Peripheral Vision__Level,0.0018955182266808216
+Abilities + knowledge,Ability__Problem Sensitivity__Importance,0.010119048275600472
+Abilities + knowledge,Ability__Problem Sensitivity__Level,0.016747535085790476
+Abilities + knowledge,Ability__Rate Control__Importance,0.005257550086511386
+Abilities + knowledge,Ability__Rate Control__Level,0.004121552251623164
+Abilities + knowledge,Ability__Reaction Time__Importance,0.003927787947099291
+Abilities + knowledge,Ability__Reaction Time__Level,0.0032167193096858788
+Abilities + knowledge,Ability__Response Orientation__Importance,0.0019320323122282268
+Abilities + knowledge,Ability__Response Orientation__Level,0.0025499593270855805
+Abilities + knowledge,Ability__Selective Attention__Importance,0.0019605737296289755
+Abilities + knowledge,Ability__Selective Attention__Level,0.002320261566690126
+Abilities + knowledge,Ability__Sound Localization__Importance,0.002190586337504906
+Abilities + knowledge,Ability__Sound Localization__Level,0.002394573915246384
+Abilities + knowledge,Ability__Spatial Orientation__Importance,0.0033977055154181582
+Abilities + knowledge,Ability__Spatial Orientation__Level,0.005475864426837284
+Abilities + knowledge,Ability__Speech Clarity__Importance,0.003090850351688689
+Abilities + knowledge,Ability__Speech Clarity__Level,0.005656599286836863
+Abilities + knowledge,Ability__Speech Recognition__Importance,0.0035124689311098103
+Abilities + knowledge,Ability__Speech Recognition__Level,0.004023230438484816
+Abilities + knowledge,Ability__Speed of Closure__Importance,0.003445670101379492
+Abilities + knowledge,Ability__Speed of Closure__Level,0.0038087278877814773
+Abilities + knowledge,Ability__Speed of Limb Movement__Importance,0.0017468958197532222
+Abilities + knowledge,Ability__Speed of Limb Movement__Level,0.0031113340407326524
+Abilities + knowledge,Ability__Stamina__Importance,0.0035190331146884093
+Abilities + knowledge,Ability__Stamina__Level,0.003081210027900921
+Abilities + knowledge,Ability__Static Strength__Importance,0.002166488110529117
+Abilities + knowledge,Ability__Static Strength__Level,0.003028039443754203
+Abilities + knowledge,Ability__Time Sharing__Importance,0.004735415849253615
+Abilities + knowledge,Ability__Time Sharing__Level,0.0037215682852605827
+Abilities + knowledge,Ability__Trunk Strength__Importance,0.003206071254806693
+Abilities + knowledge,Ability__Trunk Strength__Level,0.003191700400027007
+Abilities + knowledge,Ability__Visual Color Discrimination__Importance,0.0029212442630672784
+Abilities + knowledge,Ability__Visual Color Discrimination__Level,0.005517384121143563
+Abilities + knowledge,Ability__Visualization__Importance,0.0023509766597163634
+Abilities + knowledge,Ability__Visualization__Level,0.0025564581669793893
+Abilities + knowledge,Ability__Wrist-Finger Speed__Importance,0.002681406416928803
+Abilities + knowledge,Ability__Wrist-Finger Speed__Level,0.003098048755276568
+Abilities + knowledge,Ability__Written Comprehension__Importance,0.0036973984967895485
+Abilities + knowledge,Ability__Written Comprehension__Level,0.008461057133773354
+Abilities + knowledge,Ability__Written Expression__Importance,0.00569520308796201
+Abilities + knowledge,Ability__Written Expression__Level,0.011105925677528711
+Abilities + knowledge,Knowledge__Administration and Management__Importance,0.005976269955493389
+Abilities + knowledge,Knowledge__Administration and Management__Level,0.006168733510499641
+Abilities + knowledge,Knowledge__Administrative__Importance,0.006440231573058329
+Abilities + knowledge,Knowledge__Administrative__Level,0.005443196803502858
+Abilities + knowledge,Knowledge__Biology__Importance,0.023666829197328806
+Abilities + knowledge,Knowledge__Biology__Level,0.021231664448109047
+Abilities + knowledge,Knowledge__Building and Construction__Importance,0.0041901305569264965
+Abilities + knowledge,Knowledge__Building and Construction__Level,0.004583335266935142
+Abilities + knowledge,Knowledge__Chemistry__Importance,0.009340069121957
+Abilities + knowledge,Knowledge__Chemistry__Level,0.00923600998669124
+Abilities + knowledge,Knowledge__Communications and Media__Importance,0.007179091979284102
+Abilities + knowledge,Knowledge__Communications and Media__Level,0.006394820640395154
+Abilities + knowledge,Knowledge__Computers and Electronics__Importance,0.0059455819272263314
+Abilities + knowledge,Knowledge__Computers and Electronics__Level,0.006071287754258159
+Abilities + knowledge,Knowledge__Customer and Personal Service__Importance,0.011340602399697829
+Abilities + knowledge,Knowledge__Customer and Personal Service__Level,0.007248307548390035
+Abilities + knowledge,Knowledge__Design__Importance,0.004197462823521104
+Abilities + knowledge,Knowledge__Design__Level,0.006045809741761231
+Abilities + knowledge,Knowledge__Economics and Accounting__Importance,0.005264180545458188
+Abilities + knowledge,Knowledge__Economics and Accounting__Level,0.006062829010043554
+Abilities + knowledge,Knowledge__Education and Training__Importance,0.00871768825025297
+Abilities + knowledge,Knowledge__Education and Training__Level,0.007988894629802944
+Abilities + knowledge,Knowledge__Engineering and Technology__Importance,0.0037921934386142366
+Abilities + knowledge,Knowledge__Engineering and Technology__Level,0.004275571889516858
+Abilities + knowledge,Knowledge__English Language__Importance,0.00925528825192115
+Abilities + knowledge,Knowledge__English Language__Level,0.006526813712873337
+Abilities + knowledge,Knowledge__Fine Arts__Importance,0.008707810162639829
+Abilities + knowledge,Knowledge__Fine Arts__Level,0.007771787206361432
+Abilities + knowledge,Knowledge__Food Production__Importance,0.0077782122059219
+Abilities + knowledge,Knowledge__Food Production__Level,0.006157561629967694
+Abilities + knowledge,Knowledge__Foreign Language__Importance,0.006466630567417721
+Abilities + knowledge,Knowledge__Foreign Language__Level,0.006260701161229337
+Abilities + knowledge,Knowledge__Geography__Importance,0.005861499928758284
+Abilities + knowledge,Knowledge__Geography__Level,0.007481309950452618
+Abilities + knowledge,Knowledge__History and Archeology__Importance,0.01259819169877437
+Abilities + knowledge,Knowledge__History and Archeology__Level,0.012937604018744643
+Abilities + knowledge,Knowledge__Law and Government__Importance,0.006733963183039999
+Abilities + knowledge,Knowledge__Law and Government__Level,0.008164211917826548
+Abilities + knowledge,Knowledge__Mathematics__Importance,0.006263893426714424
+Abilities + knowledge,Knowledge__Mathematics__Level,0.005422089696562105
+Abilities + knowledge,Knowledge__Mechanical__Importance,0.004760214102873742
+Abilities + knowledge,Knowledge__Mechanical__Level,0.0043864985061374375
+Abilities + knowledge,Knowledge__Medicine and Dentistry__Importance,0.021141218795813342
+Abilities + knowledge,Knowledge__Medicine and Dentistry__Level,0.019990213890370707
+Abilities + knowledge,Knowledge__Personnel and Human Resources__Importance,0.007840448343924585
+Abilities + knowledge,Knowledge__Personnel and Human Resources__Level,0.012511333029837977
+Abilities + knowledge,Knowledge__Philosophy and Theology__Importance,0.007417381438542498
+Abilities + knowledge,Knowledge__Philosophy and Theology__Level,0.007531119577391303
+Abilities + knowledge,Knowledge__Physics__Importance,0.004092587437537408
+Abilities + knowledge,Knowledge__Physics__Level,0.005107358676830986
+Abilities + knowledge,Knowledge__Production and Processing__Importance,0.007470597112820664
+Abilities + knowledge,Knowledge__Production and Processing__Level,0.005042566620934065
+Abilities + knowledge,Knowledge__Psychology__Importance,0.007143441164300334
+Abilities + knowledge,Knowledge__Psychology__Level,0.0076933646824890786
+Abilities + knowledge,Knowledge__Public Safety and Security__Importance,0.006468227223496646
+Abilities + knowledge,Knowledge__Public Safety and Security__Level,0.006159048184608078
+Abilities + knowledge,Knowledge__Sales and Marketing__Importance,0.005714026567903674
+Abilities + knowledge,Knowledge__Sales and Marketing__Level,0.006862518898228847
+Abilities + knowledge,Knowledge__Sociology and Anthropology__Importance,0.008968023927796437
+Abilities + knowledge,Knowledge__Sociology and Anthropology__Level,0.008467278096531463
+Abilities + knowledge,Knowledge__Telecommunications__Importance,0.004965338993902368
+Abilities + knowledge,Knowledge__Telecommunications__Level,0.00412780384005318
+Abilities + knowledge,Knowledge__Therapy and Counseling__Importance,0.009483989252512627
+Abilities + knowledge,Knowledge__Therapy and Counseling__Level,0.012122020492429235
+Abilities + knowledge,Knowledge__Transportation__Importance,0.00686216949286214
+Abilities + knowledge,Knowledge__Transportation__Level,0.007436432127350153
+All feature groups,Skill__Active Learning__Importance,0.006170029124502155
+All feature groups,Skill__Active Learning__Level,0.006352820897710693
+All feature groups,Skill__Active Listening__Importance,0.0039890160874143125
+All feature groups,Skill__Active Listening__Level,0.0027693310112217513
+All feature groups,Skill__Critical Thinking__Importance,0.007250093822419249
+All feature groups,Skill__Critical Thinking__Level,0.006407633991364201
+All feature groups,Skill__Learning Strategies__Importance,0.013356857617649548
+All feature groups,Skill__Learning Strategies__Level,0.010146379745404438
+All feature groups,Skill__Mathematics__Importance,0.002979900807539994
+All feature groups,Skill__Mathematics__Level,0.0042164898361756456
+All feature groups,Skill__Monitoring__Importance,0.003152199260180096
+All feature groups,Skill__Monitoring__Level,0.008718025932923808
+All feature groups,Skill__Reading Comprehension__Importance,0.00267968231185589
+All feature groups,Skill__Reading Comprehension__Level,0.005275086400560698
+All feature groups,Skill__Science__Importance,0.012174794857400943
+All feature groups,Skill__Science__Level,0.012525455903508913
+All feature groups,Skill__Speaking__Importance,0.005529381553365162
+All feature groups,Skill__Speaking__Level,0.006673174734752115
+All feature groups,Skill__Writing__Importance,0.003053750988224416
+All feature groups,Skill__Writing__Level,0.004697763843689239
+All feature groups,Ability__Arm-Hand Steadiness__Importance,0.0019326946252597693
+All feature groups,Ability__Arm-Hand Steadiness__Level,0.002205565631744044
+All feature groups,Ability__Auditory Attention__Importance,0.0034628559656969676
+All feature groups,Ability__Auditory Attention__Level,0.0030119917282657193
+All feature groups,Ability__Category Flexibility__Importance,0.0027539031062336064
+All feature groups,Ability__Category Flexibility__Level,0.00486740164146541
+All feature groups,Ability__Control Precision__Importance,0.0021756376811329567
+All feature groups,Ability__Control Precision__Level,0.0026509796262510535
+All feature groups,Ability__Deductive Reasoning__Importance,0.010164602115387507
+All feature groups,Ability__Deductive Reasoning__Level,0.013907940258973857
+All feature groups,Ability__Depth Perception__Importance,0.0032462495793912126
+All feature groups,Ability__Depth Perception__Level,0.0031593202676727856
+All feature groups,Ability__Dynamic Flexibility__Importance,0.002272313054382187
+All feature groups,Ability__Dynamic Flexibility__Level,0.0023589917142841127
+All feature groups,Ability__Dynamic Strength__Importance,0.0017501732172142776
+All feature groups,Ability__Dynamic Strength__Level,0.003030302415548631
+All feature groups,Ability__Explosive Strength__Importance,0.0015743889838693611
+All feature groups,Ability__Explosive Strength__Level,0.0032490884045697998
+All feature groups,Ability__Extent Flexibility__Importance,0.002392404825992642
+All feature groups,Ability__Extent Flexibility__Level,0.004565289090535172
+All feature groups,Ability__Far Vision__Importance,0.003426099790645827
+All feature groups,Ability__Far Vision__Level,0.0031107374424258014
+All feature groups,Ability__Finger Dexterity__Importance,0.0026703639793024276
+All feature groups,Ability__Finger Dexterity__Level,0.002944656299310502
+All feature groups,Ability__Flexibility of Closure__Importance,0.004116181184790938
+All feature groups,Ability__Flexibility of Closure__Level,0.006206161037523266
+All feature groups,Ability__Fluency of Ideas__Importance,0.003845585134328172
+All feature groups,Ability__Fluency of Ideas__Level,0.006697913292763195
+All feature groups,Ability__Glare Sensitivity__Importance,0.002391667843167417
+All feature groups,Ability__Glare Sensitivity__Level,0.00272635562991944
+All feature groups,Ability__Gross Body Coordination__Importance,0.004373631250031606
+All feature groups,Ability__Gross Body Coordination__Level,0.0030172103591755233
+All feature groups,Ability__Gross Body Equilibrium__Importance,0.004625371030262146
+All feature groups,Ability__Gross Body Equilibrium__Level,0.004147401831071788
+All feature groups,Ability__Hearing Sensitivity__Importance,0.00405115068791483
+All feature groups,Ability__Hearing Sensitivity__Level,0.003596333691893436
+All feature groups,Ability__Inductive Reasoning__Importance,0.012204763256704828
+All feature groups,Ability__Inductive Reasoning__Level,0.0072951950145202305
+All feature groups,Ability__Information Ordering__Importance,0.003879385906937974
+All feature groups,Ability__Information Ordering__Level,0.008889017983796373
+All feature groups,Ability__Manual Dexterity__Importance,0.0022858333350244437
+All feature groups,Ability__Manual Dexterity__Level,0.0026727631039424123
+All feature groups,Ability__Mathematical Reasoning__Importance,0.0033879171311437537
+All feature groups,Ability__Mathematical Reasoning__Level,0.0033665983683782703
+All feature groups,Ability__Memorization__Importance,0.0031012336134842084
+All feature groups,Ability__Memorization__Level,0.0023647441649417705
+All feature groups,Ability__Multilimb Coordination__Importance,0.002524039872896133
+All feature groups,Ability__Multilimb Coordination__Level,0.002806989481007976
+All feature groups,Ability__Near Vision__Importance,0.004677476203365371
+All feature groups,Ability__Near Vision__Level,0.0027902517805498453
+All feature groups,Ability__Night Vision__Importance,0.0018463307051316848
+All feature groups,Ability__Night Vision__Level,0.003311797693374187
+All feature groups,Ability__Number Facility__Importance,0.0025655937708729554
+All feature groups,Ability__Number Facility__Level,0.0030992781638006345
+All feature groups,Ability__Oral Comprehension__Importance,0.0034303930797599256
+All feature groups,Ability__Oral Comprehension__Level,0.008172967296425073
+All feature groups,Ability__Oral Expression__Importance,0.004641849502473693
+All feature groups,Ability__Oral Expression__Level,0.00708615967706018
+All feature groups,Ability__Originality__Importance,0.003479492094552994
+All feature groups,Ability__Originality__Level,0.007544102708021214
+All feature groups,Ability__Perceptual Speed__Importance,0.005742159426185538
+All feature groups,Ability__Perceptual Speed__Level,0.005106135294658696
+All feature groups,Ability__Peripheral Vision__Importance,0.0019906779965345772
+All feature groups,Ability__Peripheral Vision__Level,0.0034665542104178595
+All feature groups,Ability__Problem Sensitivity__Importance,0.008835297409915928
+All feature groups,Ability__Problem Sensitivity__Level,0.013139191784971757
+All feature groups,Ability__Rate Control__Importance,0.0032352178529554704
+All feature groups,Ability__Rate Control__Level,0.0035168019908153863
+All feature groups,Ability__Reaction Time__Importance,0.003202564192259163
+All feature groups,Ability__Reaction Time__Level,0.002730144627926844
+All feature groups,Ability__Response Orientation__Importance,0.0020191819400455975
+All feature groups,Ability__Response Orientation__Level,0.0021252312193351755
+All feature groups,Ability__Selective Attention__Importance,0.0020101850370559354
+All feature groups,Ability__Selective Attention__Level,0.0026703977742812864
+All feature groups,Ability__Sound Localization__Importance,0.0021962224987748546
+All feature groups,Ability__Sound Localization__Level,0.002802493516209469
+All feature groups,Ability__Spatial Orientation__Importance,0.0032936381546729556
+All feature groups,Ability__Spatial Orientation__Level,0.004553570529340305
+All feature groups,Ability__Speech Clarity__Importance,0.0029998494797075902
+All feature groups,Ability__Speech Clarity__Level,0.003883480085092215
+All feature groups,Ability__Speech Recognition__Importance,0.0024242667922712794
+All feature groups,Ability__Speech Recognition__Level,0.0028857362151186957
+All feature groups,Ability__Speed of Closure__Importance,0.0037276936529485973
+All feature groups,Ability__Speed of Closure__Level,0.0029774879024329617
+All feature groups,Ability__Speed of Limb Movement__Importance,0.0026477588727864456
+All feature groups,Ability__Speed of Limb Movement__Level,0.0023328521062865155
+All feature groups,Ability__Stamina__Importance,0.003678286827718333
+All feature groups,Ability__Stamina__Level,0.0029835643610313343
+All feature groups,Ability__Static Strength__Importance,0.0018063202134140138
+All feature groups,Ability__Static Strength__Level,0.002286109106384652
+All feature groups,Ability__Time Sharing__Importance,0.005538011809964844
+All feature groups,Ability__Time Sharing__Level,0.002819366198392314
+All feature groups,Ability__Trunk Strength__Importance,0.00304653538604275
+All feature groups,Ability__Trunk Strength__Level,0.0032412517515000667
+All feature groups,Ability__Visual Color Discrimination__Importance,0.002229335461440032
+All feature groups,Ability__Visual Color Discrimination__Level,0.00547771579152069
+All feature groups,Ability__Visualization__Importance,0.002891122498665259
+All feature groups,Ability__Visualization__Level,0.002093831022152528
+All feature groups,Ability__Wrist-Finger Speed__Importance,0.0026616804353762607
+All feature groups,Ability__Wrist-Finger Speed__Level,0.003265161345894455
+All feature groups,Ability__Written Comprehension__Importance,0.0021260509348240467
+All feature groups,Ability__Written Comprehension__Level,0.0045097395555517275
+All feature groups,Ability__Written Expression__Importance,0.003931956739895642
+All feature groups,Ability__Written Expression__Level,0.005944228908988313
+All feature groups,Knowledge__Administration and Management__Importance,0.004662265246110346
+All feature groups,Knowledge__Administration and Management__Level,0.005762850999734354
+All feature groups,Knowledge__Administrative__Importance,0.005521894937398775
+All feature groups,Knowledge__Administrative__Level,0.004997101195227691
+All feature groups,Knowledge__Biology__Importance,0.019740668857945374
+All feature groups,Knowledge__Biology__Level,0.016356764655833026
+All feature groups,Knowledge__Building and Construction__Importance,0.004993961015579281
+All feature groups,Knowledge__Building and Construction__Level,0.0033911736508332705
+All feature groups,Knowledge__Chemistry__Importance,0.007703242650878809
+All feature groups,Knowledge__Chemistry__Level,0.006970890255825046
+All feature groups,Knowledge__Communications and Media__Importance,0.005165183715148038
+All feature groups,Knowledge__Communications and Media__Level,0.006238894536972637
+All feature groups,Knowledge__Computers and Electronics__Importance,0.005057890632028807
+All feature groups,Knowledge__Computers and Electronics__Level,0.004243177908438916
+All feature groups,Knowledge__Customer and Personal Service__Importance,0.011394679124593353
+All feature groups,Knowledge__Customer and Personal Service__Level,0.007380374098270811
+All feature groups,Knowledge__Design__Importance,0.004539018854094638
+All feature groups,Knowledge__Design__Level,0.0044888187625422085
+All feature groups,Knowledge__Economics and Accounting__Importance,0.004534188008171183
+All feature groups,Knowledge__Economics and Accounting__Level,0.005976025080675513
+All feature groups,Knowledge__Education and Training__Importance,0.007865157932326353
+All feature groups,Knowledge__Education and Training__Level,0.006924814006284847
+All feature groups,Knowledge__Engineering and Technology__Importance,0.0041986466286104305
+All feature groups,Knowledge__Engineering and Technology__Level,0.0025265866114244253
+All feature groups,Knowledge__English Language__Importance,0.010346957756717139
+All feature groups,Knowledge__English Language__Level,0.006911556953174533
+All feature groups,Knowledge__Fine Arts__Importance,0.007511018933983505
+All feature groups,Knowledge__Fine Arts__Level,0.008373108245022031
+All feature groups,Knowledge__Food Production__Importance,0.007654849343402574
+All feature groups,Knowledge__Food Production__Level,0.005734724618507453
+All feature groups,Knowledge__Foreign Language__Importance,0.005814578131201429
+All feature groups,Knowledge__Foreign Language__Level,0.006371596239427612
+All feature groups,Knowledge__Geography__Importance,0.0050783168509561
+All feature groups,Knowledge__Geography__Level,0.00638377978605672
+All feature groups,Knowledge__History and Archeology__Importance,0.011862603720075771
+All feature groups,Knowledge__History and Archeology__Level,0.01248161839724668
+All feature groups,Knowledge__Law and Government__Importance,0.007649540769468761
+All feature groups,Knowledge__Law and Government__Level,0.007489906607588458
+All feature groups,Knowledge__Mathematics__Importance,0.004866417452790153
+All feature groups,Knowledge__Mathematics__Level,0.005537979810223479
+All feature groups,Knowledge__Mechanical__Importance,0.00444103807752411
+All feature groups,Knowledge__Mechanical__Level,0.004945895393085749
+All feature groups,Knowledge__Medicine and Dentistry__Importance,0.020134155489971498
+All feature groups,Knowledge__Medicine and Dentistry__Level,0.017230020894115704
+All feature groups,Knowledge__Personnel and Human Resources__Importance,0.007571577356419555
+All feature groups,Knowledge__Personnel and Human Resources__Level,0.011800284532664974
+All feature groups,Knowledge__Philosophy and Theology__Importance,0.007004385246193672
+All feature groups,Knowledge__Philosophy and Theology__Level,0.00705930042774234
+All feature groups,Knowledge__Physics__Importance,0.004284515740220191
+All feature groups,Knowledge__Physics__Level,0.004068039036489515
+All feature groups,Knowledge__Production and Processing__Importance,0.004839032097948537
+All feature groups,Knowledge__Production and Processing__Level,0.005453375521305103
+All feature groups,Knowledge__Psychology__Importance,0.007142456146510801
+All feature groups,Knowledge__Psychology__Level,0.00647527928590436
+All feature groups,Knowledge__Public Safety and Security__Importance,0.0063536231594098335
+All feature groups,Knowledge__Public Safety and Security__Level,0.00538166919272773
+All feature groups,Knowledge__Sales and Marketing__Importance,0.006196770895207175
+All feature groups,Knowledge__Sales and Marketing__Level,0.004869355975785377
+All feature groups,Knowledge__Sociology and Anthropology__Importance,0.006371066392041455
+All feature groups,Knowledge__Sociology and Anthropology__Level,0.006391440186653768
+All feature groups,Knowledge__Telecommunications__Importance,0.004413788784138238
+All feature groups,Knowledge__Telecommunications__Level,0.0046976053758086235
+All feature groups,Knowledge__Therapy and Counseling__Importance,0.008339428336560957
+All feature groups,Knowledge__Therapy and Counseling__Level,0.010522369443108828
+All feature groups,Knowledge__Transportation__Importance,0.006541286599101443
+All feature groups,Knowledge__Transportation__Level,0.007503401466384896

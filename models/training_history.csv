@@ -1,0 +1,12 @@
+Run Timestamp UTC,Feature Set,Model,Accuracy,Balanced Accuracy,Macro F1,Train Rows,Test Rows,Feature Count,Random State,Growth Thresholds
+2026-10-10T18:03:55+00:00,skills_abilities_knowledge_v2,Decision tree,0.5131578947368421,0.5211159211159211,0.5119889856731962,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:03:55+00:00,skills_abilities_knowledge_v2,Random forest,0.5460526315789473,0.5568783068783069,0.5426824133720686,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:07:10+00:00,skills_abilities_knowledge_v2,Majority-class baseline,0.4144736842105263,0.3333333333333333,0.1953488372093023,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:07:10+00:00,skills_abilities_knowledge_v2,Decision tree,0.5131578947368421,0.5211159211159211,0.5119889856731962,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:07:10+00:00,skills_abilities_knowledge_v2,Random forest,0.5460526315789473,0.5568783068783069,0.5426824133720686,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:08:18+00:00,skills_abilities_knowledge_v2,Majority-class baseline,0.4144736842105263,0.3333333333333333,0.1953488372093023,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:08:18+00:00,skills_abilities_knowledge_v2,Decision tree,0.5131578947368421,0.5211159211159211,0.5119889856731962,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:08:18+00:00,skills_abilities_knowledge_v2,Random forest,0.5460526315789473,0.5568783068783069,0.5426824133720686,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:10:23+00:00,skills_abilities_knowledge_v2,Majority-class baseline,0.4144736842105263,0.3333333333333333,0.19534883720930232,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:10:23+00:00,skills_abilities_knowledge_v2,Decision tree,0.5131578947368421,0.5211159211159211,0.5119889856731962,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
+2026-10-10T18:10:23+00:00,skills_abilities_knowledge_v2,Random forest,0.5460526315789473,0.5568783068783069,0.5426824133720686,608,152,190,42,Declining < 0%; Slow 0-<5%; Fast >=5%
