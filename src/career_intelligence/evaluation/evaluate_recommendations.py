@@ -1,4 +1,5 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import joblib
 import pandas as pd
@@ -10,7 +11,7 @@ import retrieval.semantic_matcher as semantic_matcher
 from sentence_transformers import SentenceTransformer
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 OUTPUT = ROOT / "models" / "evaluation"
 OUTPUT.mkdir(parents=True, exist_ok=True)

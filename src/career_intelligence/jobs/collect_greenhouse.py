@@ -1,5 +1,6 @@
 
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 from datetime import datetime, timezone
 import csv
 import html
@@ -11,7 +12,7 @@ import pandas as pd
 import requests
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 RAW_DIR = ROOT / "data" / "raw" / "job_postings"
 BOARD_FILE = RAW_DIR / "employer_boards.csv"
 RAW_FILE = RAW_DIR / "greenhouse_raw.jsonl"

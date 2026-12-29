@@ -1,8 +1,9 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import pandas as pd
 
-RAW_DIR_ONET = Path("data/raw/onet")
-RAW_DIR_BLS = Path("data/raw/bls")
+RAW_DIR_ONET = PROJECT_ROOT / "data/raw/onet"
+RAW_DIR_BLS = PROJECT_ROOT / "data/raw/bls"
 
 
 def inspect_file(file_path):

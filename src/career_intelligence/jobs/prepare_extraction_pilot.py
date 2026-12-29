@@ -1,8 +1,9 @@
 
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 INPUT_FILE = ROOT / "data" / "processed" / "broad_candidate_postings.csv"
 OUTPUT_FILE = ROOT / "data" / "processed" / "extraction_pilot_50.csv"

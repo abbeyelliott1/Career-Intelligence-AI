@@ -1,10 +1,11 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import re
 import pandas as pd
 
-RAW_ONET = Path("data/raw/onet")
-RAW_BLS = Path("data/raw/bls")
-PROCESSED = Path("data/processed")
+RAW_ONET = PROJECT_ROOT / "data/raw/onet"
+RAW_BLS = PROJECT_ROOT / "data/raw/bls"
+PROCESSED = PROJECT_ROOT / "data/processed"
 
 PROCESSED.mkdir(parents=True, exist_ok=True)
 

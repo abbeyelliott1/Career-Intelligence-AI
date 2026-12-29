@@ -1,8 +1,9 @@
 
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import pandas as pd
 
-root = Path("data/raw/onet")
+root = PROJECT_ROOT / "data/raw/onet"
 
 for path in sorted(root.iterdir()):
     if path.suffix.lower() not in {".csv", ".xlsx", ".txt"}:

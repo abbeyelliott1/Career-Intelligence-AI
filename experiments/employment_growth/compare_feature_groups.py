@@ -1,5 +1,6 @@
 
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import re
 
 import pandas as pd
@@ -18,9 +19,9 @@ from sklearn.pipeline import Pipeline
 # 1. CONFIGURATION
 # --------------------------------------------------
 
-DATA_DIR = Path("data/processed")
-RAW_ONET = Path("data/raw/onet")
-MODEL_DIR = Path("models")
+DATA_DIR = PROJECT_ROOT / "data/processed"
+RAW_ONET = PROJECT_ROOT / "data/raw/onet"
+MODEL_DIR = PROJECT_ROOT / "models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
 GROWTH_COL = "Employment Percent Change, 2025-2035"

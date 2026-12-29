@@ -1,6 +1,7 @@
 import argparse
 import hashlib
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import numpy as np
 import pandas as pd
@@ -10,7 +11,7 @@ from sentence_transformers import SentenceTransformer
 from retrieval.semantic_matcher import embed_documents
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 CATALOG_PATH = (
     ROOT / "data" / "processed"

@@ -1,11 +1,12 @@
 import argparse
 import re
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 DATA = (
     ROOT / "data" / "processed"

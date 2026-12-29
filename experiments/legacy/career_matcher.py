@@ -1,11 +1,12 @@
 
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import pandas as pd
 
 
 # Project paths
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 DATA_DIR = ROOT / "data" / "processed"
 OUTPUT_DIR = ROOT / "data" / "processed" / "matching_results"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

@@ -3,6 +3,7 @@ import json
 import os
 import time
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import pandas as pd
 from dotenv import load_dotenv
@@ -10,7 +11,7 @@ from google import genai
 from google.genai import types
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 INPUT_FILE = (
     ROOT / "data" / "processed" / "extraction_pilot_50.csv"

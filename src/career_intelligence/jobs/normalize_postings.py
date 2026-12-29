@@ -1,9 +1,10 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import json
 import pandas as pd
 from rapidfuzz import process, fuzz
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 PROCESSED_DIR = ROOT / "data" / "processed"
 OCCUPATION_DATA = PROCESSED_DIR / "occupation_intelligence"
 

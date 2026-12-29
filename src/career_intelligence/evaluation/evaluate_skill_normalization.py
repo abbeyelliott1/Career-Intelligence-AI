@@ -1,4 +1,5 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import pandas as pd
 
@@ -9,7 +10,7 @@ from career_intelligence.skills import skill_normalizer
 from retrieval.semantic_matcher import embed_documents
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 OUTPUT = ROOT / "models" / "evaluation"
 

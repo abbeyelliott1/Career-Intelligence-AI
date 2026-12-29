@@ -1,5 +1,6 @@
 import argparse
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 
 import joblib
 import numpy as np
@@ -9,7 +10,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = PROJECT_ROOT
 
 DATA_PATH = ROOT / "data" / "processed" / "occupation_profiles.csv"
 

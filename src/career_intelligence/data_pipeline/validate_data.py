@@ -1,7 +1,8 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import pandas as pd
 
-DATA_DIR = Path("data/processed")
+DATA_DIR = PROJECT_ROOT / "data/processed"
 
 career = pd.read_csv(DATA_DIR / "career_dataset.csv")
 projections = pd.read_csv(

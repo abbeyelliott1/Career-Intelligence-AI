@@ -1,4 +1,5 @@
 from pathlib import Path
+from career_intelligence.config import PROJECT_ROOT
 import re
 import pandas as pd
 import datetime
@@ -14,8 +15,8 @@ from sklearn.metrics import (
 from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 
-DATA_DIR = Path("data/processed")
-MODEL_DIR = Path("models")
+DATA_DIR = PROJECT_ROOT / "data/processed"
+MODEL_DIR = PROJECT_ROOT / "models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
 # --------------------------------------------------
@@ -54,7 +55,7 @@ career["Growth Category"] = pd.cut(
 # Each occupation gets one feature for each skill/scale pair.
 # Example: "Active Listening__Importance"
 #          "Active Listening__Level"
-RAW_ONET = Path("data/raw/onet")
+RAW_ONET = PROJECT_ROOT / "data/raw/onet"
 
 
 def clean_onet_code(value):
