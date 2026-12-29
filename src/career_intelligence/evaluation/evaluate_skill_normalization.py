@@ -4,7 +4,7 @@ import pandas as pd
 
 from sentence_transformers import SentenceTransformer
 
-import skill_normalizer
+from career_intelligence.skills import skill_normalizer
 
 from retrieval.semantic_matcher import embed_documents
 
