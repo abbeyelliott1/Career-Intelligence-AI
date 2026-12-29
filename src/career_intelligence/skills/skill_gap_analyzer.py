@@ -16,10 +16,30 @@ DATA = (
 KEY = "ONET_SOC_Code"
 
 TECH_ALIASES = [
-    ["sql", "structured query language"],
-    ["gcp", "google cloud", "google cloud platform"],
-    ["aws", "amazon web services"],
-    ["power bi", "microsoft power bi"]
+    [
+        "sql",
+        "structured query language",
+        "structured query language sql"
+    ],
+    [
+        "gcp",
+        "google cloud",
+        "google cloud platform",
+        "google cloud software"
+    ],
+    [
+        "aws",
+        "amazon web services",
+        "amazon web services aws software"
+    ],
+    [
+        "power bi",
+        "microsoft power bi"
+    ],
+    [
+        "salesforce",
+        "salesforce software"
+    ]
 ]
 
 
@@ -65,34 +85,17 @@ def match_skill(target, candidate_skills, technology=False):
         if normalized_target == normalized_skill:
             return skill
 
-        if not technology:
-            continue
+        if technology:
 
-        variants = [normalized_skill]
+            for aliases in TECH_ALIASES:
 
-        for aliases in TECH_ALIASES:
-
-            if normalized_skill in aliases:
-                variants.extend(aliases)
-
-        for variant in variants:
-
-            # Avoid ambiguous partial matches for
-            # very short technical terms.
-            if len(variant) < 3:
-                continue
-
-            pattern = (
-                r"(?<![a-z0-9+#.])"
-                + re.escape(variant)
-                + r"(?![a-z0-9+#.])"
-            )
-
-            if re.search(pattern, normalized_target):
-                return skill
+                if (
+                    normalized_skill in aliases
+                    and normalized_target in aliases
+                ):
+                    return skill
 
     return ""
-
 
 def assess_skill(
     target,
