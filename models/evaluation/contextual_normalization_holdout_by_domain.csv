@@ -1,0 +1,21 @@
+Domain,Model,Hit@5,Anchor_Recall@5,MRR@5
+Accounting,Contextual,1.0,0.6666666666666666,1.0
+Accounting,Semantic Baseline,1.0,0.6666666666666666,1.0
+Education,Contextual,1.0,0.6666666666666666,0.75
+Education,Semantic Baseline,1.0,0.5,0.6666666666666666
+Electrical Trades,Contextual,1.0,0.3333333333333333,0.6666666666666666
+Electrical Trades,Semantic Baseline,0.5,0.16666666666666666,0.16666666666666666
+Graphic Design,Contextual,1.0,1.0,1.0
+Graphic Design,Semantic Baseline,1.0,0.3333333333333333,1.0
+Healthcare,Contextual,1.0,0.6666666666666666,0.75
+Healthcare,Semantic Baseline,1.0,0.5,1.0
+Human Resources,Contextual,1.0,0.3333333333333333,1.0
+Human Resources,Semantic Baseline,0.0,0.0,0.0
+Marketing,Contextual,1.0,0.6666666666666666,1.0
+Marketing,Semantic Baseline,1.0,0.6666666666666666,1.0
+Mechanical Engineering,Contextual,1.0,0.3333333333333333,0.2
+Mechanical Engineering,Semantic Baseline,0.0,0.0,0.0
+Sales,Contextual,1.0,0.6666666666666666,0.625
+Sales,Semantic Baseline,1.0,0.6666666666666666,0.625
+Technology,Contextual,1.0,0.6666666666666666,0.6666666666666666
+Technology,Semantic Baseline,1.0,0.3333333333333333,0.75
