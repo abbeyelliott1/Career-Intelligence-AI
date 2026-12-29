@@ -1,3 +1,4 @@
+README.md
 pyproject.toml
 src/career_intelligence/__init__.py
 src/career_intelligence/config.py
@@ -30,3 +31,4 @@ src/career_intelligence_ai.egg-info/PKG-INFO
 src/career_intelligence_ai.egg-info/SOURCES.txt
 src/career_intelligence_ai.egg-info/dependency_links.txt
 src/career_intelligence_ai.egg-info/top_level.txt
+tests/test_core.py
