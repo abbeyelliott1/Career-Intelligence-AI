@@ -6,7 +6,7 @@ from sentence_transformers import SentenceTransformer
 
 import skill_normalizer
 
-from semantic_matcher import embed_documents
+from retrieval.semantic_matcher import embed_documents
 
 
 ROOT = Path(__file__).resolve().parents[1]

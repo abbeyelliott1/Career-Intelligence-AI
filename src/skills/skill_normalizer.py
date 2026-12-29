@@ -7,7 +7,7 @@ import pandas as pd
 
 from sentence_transformers import SentenceTransformer
 
-from semantic_matcher import embed_documents
+from retrieval.semantic_matcher import embed_documents
 
 
 ROOT = Path(__file__).resolve().parents[1]

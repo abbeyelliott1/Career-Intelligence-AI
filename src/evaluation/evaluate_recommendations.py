@@ -3,9 +3,9 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-import hybrid_matcher
-import tfidf_matcher
-import semantic_matcher
+import retrieval.hybrid_matcher as hybrid_matcher
+import retrieval.tfidf_matcher as tfidf_matcher
+import retrieval.semantic_matcher as semantic_matcher
 
 from sentence_transformers import SentenceTransformer
 
