@@ -1,0 +1,30 @@
+# Tested with Python 3.12.7
+
+# Data processing
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+pyarrow==16.1.0
+openpyxl==3.1.5
+
+# Machine learning
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# Natural language processing
+torch==2.2.2
+transformers==4.57.1
+sentence-transformers==5.1.2
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+
+# Application
+streamlit==1.37.1
+
+# Generative AI integration
+google-genai==2.31.0
+python-dotenv==1.2.4
+
+# Data ingestion
+requests==2.32.3
