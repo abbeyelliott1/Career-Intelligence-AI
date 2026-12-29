@@ -41,7 +41,20 @@ CONTEXT_BY_DOMAIN = {
 # 2. RUN COMPARATIVE EVALUATION
 # --------------------------------------------------
 
-def main():
+def main(
+    cases=None,
+    context_by_domain=None,
+    output_prefix="contextual_normalization"
+):
+
+    cases = CASES if cases is None else cases
+
+    context_by_domain = (
+        CONTEXT_BY_DOMAIN
+        if context_by_domain is None
+        else context_by_domain
+    )
+
 
     print("Loading competency catalog...")
 
@@ -74,7 +87,7 @@ def main():
     available_concepts = set(catalog["Concept_ID"])
     available_labels = set(catalog["Label"])
 
-    for domain, occupation_code in CONTEXT_BY_DOMAIN.items():
+    for domain, occupation_code in context_by_domain.items():
 
         matching = context_index[
             (
@@ -97,7 +110,7 @@ def main():
                 f"No matching context for {domain}"
             )
 
-    for case in CASES:
+    for case in cases:
 
         missing = (
             set(case["expected"]) - available_labels
@@ -123,7 +136,7 @@ def main():
     )
 
     queries = [
-        case["query"] for case in CASES
+        case["query"] for case in cases
     ]
 
     query_vectors, _ = semantic_matcher.embed_documents(
@@ -137,13 +150,13 @@ def main():
     # 3. COMPARE BASELINE AND CONTEXTUAL MODEL
     # --------------------------------------------------
 
-    for case, vector in zip(CASES, query_vectors):
+    for case, vector in zip(cases, query_vectors):
 
         domain = case["domain"]
         query = case["query"]
         expected = case["expected"]
 
-        occupation_code = CONTEXT_BY_DOMAIN[domain]
+        occupation_code = context_by_domain[domain]
 
         baseline_results = (
             skill_normalizer.rank_concepts(
@@ -251,7 +264,7 @@ def main():
 
     print(improvement.round(4).to_string())
 
-    print(f"\nProfiles evaluated: {len(CASES)}")
+    print(f"\nProfiles evaluated: {len(cases)}")
     print(f"Total evaluations: {len(detailed)}")
 
     # --------------------------------------------------
@@ -264,17 +277,17 @@ def main():
     )
 
     detailed.to_csv(
-        OUTPUT / "contextual_normalization_detailed.csv",
+        OUTPUT / f"{output_prefix}_detailed.csv",
         index=False
     )
 
     domain_summary.to_csv(
-        OUTPUT / "contextual_normalization_by_domain.csv",
+        OUTPUT / f"{output_prefix}_by_domain.csv",
         index=False
     )
 
     overall.to_csv(
-        OUTPUT / "contextual_normalization_comparison.csv",
+        OUTPUT / f"{output_prefix}_comparison.csv",
         index=False
     )
 
