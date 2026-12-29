@@ -5,10 +5,9 @@ import pandas as pd
 
 from sentence_transformers import SentenceTransformer
 
+from career_intelligence.config import PROJECT_ROOT
 from career_intelligence.skills import skill_normalizer
-
-from retrieval.semantic_matcher import embed_documents
-
+from career_intelligence.retrieval import semantic_matcher
 
 ROOT = PROJECT_ROOT
 
@@ -245,7 +244,7 @@ def main():
         case["query"] for case in CASES
     ]
 
-    query_vectors, _ = embed_documents(
+    query_vectors, _ = semantic_matcher.embed_documents(
         model,
         queries
     )

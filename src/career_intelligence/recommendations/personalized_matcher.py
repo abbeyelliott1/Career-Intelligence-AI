@@ -1,13 +1,10 @@
 import argparse
-import recommendations.career_readiness as career_readiness
-
 import joblib
 import pandas as pd
-
-import retrieval.tfidf_matcher as tfidf_matcher
-import retrieval.semantic_matcher as semantic_matcher
-import retrieval.hybrid_matcher as hybrid_matcher
-
+from career_intelligence.recommendations import career_readiness
+from career_intelligence.retrieval import tfidf_matcher
+from career_intelligence.retrieval import semantic_matcher
+from career_intelligence.retrieval import hybrid_matcher
 from sentence_transformers import SentenceTransformer
 
 

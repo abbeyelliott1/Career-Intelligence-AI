@@ -4,9 +4,9 @@ from career_intelligence.config import PROJECT_ROOT
 import joblib
 import pandas as pd
 
-import retrieval.hybrid_matcher as hybrid_matcher
-import retrieval.tfidf_matcher as tfidf_matcher
-import retrieval.semantic_matcher as semantic_matcher
+from career_intelligence.retrieval import hybrid_matcher
+from career_intelligence.retrieval import semantic_matcher
+from career_intelligence.retrieval import tfidf_matcher
 
 from sentence_transformers import SentenceTransformer
 

@@ -8,8 +8,7 @@ import pandas as pd
 
 from sentence_transformers import SentenceTransformer
 
-from retrieval.semantic_matcher import embed_documents
-
+from career_intelligence.retrieval.semantic_matcher import embed_documents
 
 ROOT = PROJECT_ROOT
 
