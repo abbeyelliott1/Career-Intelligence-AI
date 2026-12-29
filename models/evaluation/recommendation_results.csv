@@ -1,0 +1,31 @@
+Profile,Model,Expected_Occupation,Top_Recommendation,Expected_Rank,Hit@1,Hit@5,Hit@10,Reciprocal_Rank
+Data Analytics,TF-IDF,Data Scientists,Data Scientists,1,1,1,1,1.0
+Data Analytics,Semantic,Data Scientists,Data Scientists,1,1,1,1,1.0
+Data Analytics,Hybrid,Data Scientists,Data Scientists,1,1,1,1,1.0
+Marketing,TF-IDF,Market Research Analysts and Marketing Specialists,Market Research Analysts and Marketing Specialists,1,1,1,1,1.0
+Marketing,Semantic,Market Research Analysts and Marketing Specialists,Market Research Analysts and Marketing Specialists,1,1,1,1,1.0
+Marketing,Hybrid,Market Research Analysts and Marketing Specialists,Market Research Analysts and Marketing Specialists,1,1,1,1,1.0
+Healthcare,TF-IDF,Registered Nurses,Medical Assistants,2,0,1,1,0.5
+Healthcare,Semantic,Registered Nurses,Medical Assistants,4,0,1,1,0.25
+Healthcare,Hybrid,Registered Nurses,Medical Assistants,2,0,1,1,0.5
+Accounting,TF-IDF,Accountants and Auditors,Accountants and Auditors,1,1,1,1,1.0
+Accounting,Semantic,Accountants and Auditors,Financial Examiners,2,0,1,1,0.5
+Accounting,Hybrid,Accountants and Auditors,Accountants and Auditors,1,1,1,1,1.0
+Software Engineering,TF-IDF,Software Developers,Web Developers,5,0,1,1,0.2
+Software Engineering,Semantic,Software Developers,Web Developers,2,0,1,1,0.5
+Software Engineering,Hybrid,Software Developers,Web Developers,3,0,1,1,0.3333333333333333
+Graphic Design,TF-IDF,Graphic Designers,Graphic Designers,1,1,1,1,1.0
+Graphic Design,Semantic,Graphic Designers,Graphic Designers,1,1,1,1,1.0
+Graphic Design,Hybrid,Graphic Designers,Graphic Designers,1,1,1,1,1.0
+Electrical Trades,TF-IDF,Electricians,Electricians,1,1,1,1,1.0
+Electrical Trades,Semantic,Electricians,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",4,0,1,1,0.25
+Electrical Trades,Hybrid,Electricians,Electricians,1,1,1,1,1.0
+Cybersecurity,TF-IDF,Information Security Analysts,Information Security Engineers,5,0,1,1,0.2
+Cybersecurity,Semantic,Information Security Analysts,Information Security Engineers,2,0,1,1,0.5
+Cybersecurity,Hybrid,Information Security Analysts,Information Security Engineers,3,0,1,1,0.3333333333333333
+Mechanical Engineering,TF-IDF,Mechanical Engineers,Aerospace Engineers,8,0,0,1,0.125
+Mechanical Engineering,Semantic,Mechanical Engineers,Mechanical Drafters,3,0,1,1,0.3333333333333333
+Mechanical Engineering,Hybrid,Mechanical Engineers,Mechanical Drafters,3,0,1,1,0.3333333333333333
+Human Resources,TF-IDF,Human Resources Specialists,"Human Resources Assistants, Except Payroll and Timekeeping",4,0,1,1,0.25
+Human Resources,Semantic,Human Resources Specialists,First-Line Supervisors of Weapons Specialists/Crew Members,4,0,1,1,0.25
+Human Resources,Hybrid,Human Resources Specialists,"Human Resources Assistants, Except Payroll and Timekeeping",2,0,1,1,0.5
