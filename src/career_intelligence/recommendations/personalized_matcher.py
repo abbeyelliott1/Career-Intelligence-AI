@@ -6,7 +6,7 @@ from career_intelligence.retrieval import tfidf_matcher
 from career_intelligence.retrieval import semantic_matcher
 from career_intelligence.retrieval import hybrid_matcher
 from sentence_transformers import SentenceTransformer
-
+from career_intelligence.retrieval import retrieval_evidence
 
 INTEREST_WEIGHT = 0.25
 CANDIDATE_POOL = 50
@@ -38,12 +38,17 @@ def retrieve_occupations(
         top_k=top_k
     )
 
-    return hybrid_matcher.fuse_rankings(
+    combined = hybrid_matcher.fuse_rankings(
         lexical,
         semantic,
         top_k=top_k
     )
 
+    return retrieval_evidence.attach_retrieval_evidence(
+        hybrid=combined,
+        lexical=lexical,
+        semantic=semantic
+    )
 
 # --------------------------------------------------
 # 2. PERSONALIZED RERANKING

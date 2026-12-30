@@ -12,7 +12,42 @@ export interface HealthResponse {
     top_k: number;
   }
   
+  export interface RankingSignal {
+    rank: number | null;
+    retrieved: boolean;
+    normalized_score: number;
+    weight: number;
+    weighted_contribution: number;
+    retrieval_evidence?: RetrievalEvidence | null;
+  }
+
+  export interface RetrievalEvidence {
+    lexical_rank: number | null;
+    semantic_rank: number | null;
+    lexical_similarity: number | null;
+    matching_terms: string[];
+    semantic_similarity: number | null;
+  
+    semantic_components: {
+      role: number | null;
+      tasks: number | null;
+      competencies: number | null;
+      technology: number | null;
+    };
+  }
+  
+  export interface RecommendationExplanation {
+    ranking_method: string;
+    personalized_score: number;
+    background: RankingSignal;
+    interests: RankingSignal;
+    primary_signal: "background" | "interests" | "balanced";
+    evidence_coverage: number | null;
+    score_is_probability: false;
+  }
+
   export interface CareerRecommendation {
+    explanation?: RecommendationExplanation | null;
     occupation_code: string;
     title: string;
     background_rank: number | null;

@@ -1,5 +1,7 @@
 """Unified service layer for Career Intelligence AI."""
 
+"""Unified service layer for Career Intelligence AI."""
+
 import json
 from threading import RLock
 
@@ -11,11 +13,13 @@ from sentence_transformers import SentenceTransformer
 from career_intelligence.retrieval import (
     tfidf_matcher,
     semantic_matcher,
+    retrieval_evidence,
 )
 
 from career_intelligence.recommendations import (
     personalized_matcher,
     career_readiness,
+    explanation_engine,
 )
 
 from career_intelligence.skills import (
@@ -209,11 +213,14 @@ class CareerService:
         )
 
         # Establish a consistent interface for the API.
+                # Establish a consistent interface for the API.
         output_columns = {
             "ONET_SOC_Code": "occupation_code",
             "Title": "title",
             "Background_Rank": "background_rank",
             "Interest_Rank": "interest_rank",
+            "Background_Score": "_background_score",
+            "Interest_Score": "_interest_score",
             "Personalized_Score": "personalized_score",
             "Evidence_Coverage": "evidence_coverage",
             "Typical_Education": "typical_education",
@@ -231,7 +238,51 @@ class CareerService:
             columns=list(output_columns)
         ).rename(columns=output_columns)
 
-        return to_records(recommendations)
+        records = to_records(recommendations)
+
+        background_evidence = (
+            retrieval_evidence.evidence_by_occupation(
+                background_results
+            )
+        )
+
+        interest_evidence = (
+            retrieval_evidence.evidence_by_occupation(
+                interest_results
+            )
+        )
+
+        # Generate explanations using actual model signals.
+        for record in records:
+
+            record["explanation"] = (
+                explanation_engine.explain_recommendation(
+                    background_rank=record["background_rank"],
+                    interest_rank=record["interest_rank"],
+                    background_score=record.pop("_background_score"),
+                    interest_score=record.pop("_interest_score"),
+                    interest_weight=interest_weight,
+                    personalized_score=record[
+                        "personalized_score"
+                    ],
+                    evidence_coverage=record[
+                        "evidence_coverage"
+                    ]
+                )
+            )
+            
+            # Attach the underlying retrieval evidence.
+            code = record["occupation_code"]
+
+            record["explanation"]["background"][
+                "retrieval_evidence"
+            ] = background_evidence.get(code)
+
+            record["explanation"]["interests"][
+                "retrieval_evidence"
+            ] = interest_evidence.get(code)
+
+        return records
 
     # --------------------------------------------------
     # 2. CONTEXTUAL COMPETENCY NORMALIZATION
