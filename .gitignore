@@ -3,6 +3,12 @@
 .env.*
 !.env.example
 .streamlit/secrets.toml
+.venv/
+
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
 
 # Generated model artifacts
 models/artifacts/
