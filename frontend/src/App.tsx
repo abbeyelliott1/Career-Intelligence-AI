@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import SkillReview from "./SkillReview";
 import type { SkillReviewProps } from "./SkillReview";
+import CareerExplanation from "./CareerExplanation";
 
 import { getHealth, getRecommendations } from "./api";
 
@@ -58,10 +59,6 @@ function splitTerms(value: string | null) {
   );
 }
 
-function formatRank(value: number | null) {
-  return value === null ? "Outside candidate pool" : `#${value}`;
-}
-
 function Metric({
   label,
   value,
@@ -102,16 +99,9 @@ function CareerDetails({
           value={formatGrowth(career.projected_growth)}
         />
 
-        <Metric
-          label="Background rank"
-          value={formatRank(career.background_rank)}
-        />
-
-        <Metric
-          label="Interest rank"
-          value={formatRank(career.interest_rank)}
-        />
       </div>
+
+      <CareerExplanation explanation={career.explanation} />
 
       <section className="detail-section">
         <h3>Education and preparation</h3>
@@ -572,7 +562,7 @@ function App() {
 
                     <div className="match-summary">
                       <span>Score</span>
-                      <strong>{career.personalized_score.toFixed(3)}</strong>
+                      <strong>{(career.personalized_score * 100).toFixed(1)} / 100 </strong>
                     </div>
 
                     <div className="match-summary">
