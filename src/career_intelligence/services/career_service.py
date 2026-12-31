@@ -289,6 +289,94 @@ class CareerService:
     # 2. CONTEXTUAL COMPETENCY NORMALIZATION
     # --------------------------------------------------
 
+    def search_occupations(
+        self,
+        question,
+        top_k=5
+    ):
+        """Retrieve occupations relevant to a question."""
+
+        question = question.strip()
+
+        if not question:
+
+            raise ValueError(
+                "A question is required."
+            )
+
+        if not 1 <= top_k <= personalized_matcher.CANDIDATE_POOL:
+
+            raise ValueError(
+                "Invalid top_k value."
+            )
+
+        with self._lock:
+
+            question_results = (
+                personalized_matcher.retrieve_occupations(
+                    question,
+                    self.tfidf_artifact,
+                    self.transformer,
+                    self.profiles
+                )
+            )
+
+        # Reuse the existing occupation metadata assembly.
+        # Both inputs contain the same question results,
+        # so no separate personalization signal is added.
+
+        candidates = personalized_matcher.personalize(
+            question_results,
+            question_results,
+            self.profiles,
+            interest_weight=0.5,
+            top_k=top_k
+        )
+
+        candidates = (
+            career_readiness.enrich_recommendations(
+                recommendations=candidates,
+                profiles=self.profiles,
+                candidate_education=None
+            )
+        )
+
+        # Return occupational facts only.
+        # These are not personalized career match scores.
+
+        output_columns = {
+            "ONET_SOC_Code": "occupation_code",
+            "Title": "title",
+            "Typical_Education": "typical_education",
+            "BLS_Entry_Education": "bls_entry_education",
+            "Projected_Growth": "projected_growth",
+            "Median_Annual_Wage": "median_annual_wage",
+            "Key_Competencies": "key_competencies",
+            "Key_Tasks": "key_tasks",
+            "Key_Technologies": "key_technologies"
+        }
+
+        candidates = candidates.reindex(
+            columns=list(output_columns)
+        ).rename(columns=output_columns)
+
+        return to_records(candidates)
+
+
+    def encode_evidence(self, documents):
+        """Encode evidence using the shared transformer."""
+
+        with self._lock:
+
+            vectors, _ = (
+                semantic_matcher.embed_documents(
+                    self.transformer,
+                    documents
+                )
+            )
+
+        return vectors
+    
     def suggest_competencies(
         self,
         queries,
@@ -516,6 +604,7 @@ class CareerService:
             interest_weight=interest_weight,
             top_k=top_k
         )
+        
 
         suggestions = self.suggest_competencies(
             queries=(
