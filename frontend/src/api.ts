@@ -109,10 +109,16 @@ export interface HealthResponse {
     Contextual_Score: number;
     Match_Type: string;
   }
+
+  export type ContextMode =
+  | "activity_only"
+  | "occupation"
+  | "professional_background";
   
   export interface SuggestionGroup {
     query: string;
     occupation_context: string | null;
+    context_mode: ContextMode;
     requires_confirmation: boolean;
     suggestions: CompetencySuggestion[];
   }
@@ -144,7 +150,8 @@ export interface HealthResponse {
   
   export function normalizeSkills(
     queries: string[],
-    occupationCode: string | null = null
+    occupationCode: string | null = null,
+    professionalBackground: string | null = null
   ) {
     return request<{
       competency_suggestions: SuggestionGroup[];
@@ -156,7 +163,8 @@ export interface HealthResponse {
       body: JSON.stringify({
         queries,
         occupation_code: occupationCode,
-        top_k: 3,
+        professional_background: professionalBackground,
+        top_k: 5,
       }),
     });
   }

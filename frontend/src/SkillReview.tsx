@@ -10,10 +10,12 @@ import type {
   SkillAssessment,
   AssessmentSection,
   SkillEvidence,
+  ContextMode,
 } from "./api";
 
 export interface SkillReviewProps {
   occupationCode: string;
+  professionalBackground: string;
   reportedSkills: string;
   learningGoals: string;
   onReportedSkillsChange: (value: string) => void;
@@ -123,6 +125,7 @@ function AssessmentGroup({
 
 export default function SkillReview({
   occupationCode,
+  professionalBackground,
   reportedSkills,
   learningGoals,
   onReportedSkillsChange,
@@ -130,7 +133,7 @@ export default function SkillReview({
 }: SkillReviewProps) {
 
   const [descriptions, setDescriptions] = useState("");
-  const [contextual, setContextual] = useState(false);
+  const [contextMode, setContextMode] = useState<ContextMode>("activity_only");
 
   const [suggestions, setSuggestions] = useState<
     SuggestionGroup[]
@@ -187,8 +190,13 @@ export default function SkillReview({
     try {
       const result = await normalizeSkills(
         queries,
-        contextual ? occupationCode : null
-      );
+        contextMode === "occupation"
+            ? occupationCode
+            : null,
+        contextMode === "professional_background"
+            ? professionalBackground.trim() || null
+            : null
+        );
 
       setSuggestions(result.competency_suggestions);
 
@@ -277,24 +285,62 @@ export default function SkillReview({
         />
       </label>
 
-      <label className="context-choice">
-        <input
-          type="checkbox"
-          checked={contextual}
-          disabled={busy !== null}
-          onChange={(event) => {
-            setContextual(event.target.checked);
-            setSuggestions([]);
-          }}
-        />
+      <label>
+  Personalize your suggestions
 
-        Prioritize suggestions relevant to this career
-      </label>
+  <select
+    value={contextMode}
+    disabled={busy !== null}
+    onChange={(event) => {
+      setContextMode(event.target.value as ContextMode);
+      setSuggestions([]);
+    }}
+  >
+    <option value="activity_only">
+      Activity only
+    </option>
 
-      <p className="data-note">
-        Occupational context helps rank suggestions.
-        It does not establish that you have experience in this field.
-      </p>
+    <option
+      value="professional_background"
+      disabled={!professionalBackground.trim()}
+    >
+      My professional background
+    </option>
+
+    <option value="occupation">
+      My selected career
+    </option>
+  </select>
+</label>
+
+<div className="data-note">
+
+  {contextMode === "activity_only" && (
+    <p>
+      Suggestions are based on the activities you describe.
+    </p>
+  )}
+
+  {contextMode === "professional_background" && (
+    <p>
+      Suggestions are personalized using your
+      professional background.
+    </p>
+  )}
+
+  {contextMode === "occupation" && (
+    <p>
+      Suggestions are prioritized using the competency
+      requirements of your selected career.
+    </p>
+  )}
+
+  <p>
+    Suggested competencies require your confirmation.
+    They do not establish that you possess these skills.
+  </p>
+
+</div>
 
       <button
         className="secondary-button"

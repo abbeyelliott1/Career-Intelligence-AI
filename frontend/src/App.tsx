@@ -177,6 +177,8 @@ function App() {
   const [profile, setProfile] = useState<CareerProfile>(
     initialProfile
   );
+  const [submittedBackground, setSubmittedBackground] =
+  useState("");
 
   const [health, setHealth] = useState<HealthResponse | null>(null);
   const [offline, setOffline] = useState(false);
@@ -257,6 +259,8 @@ function App() {
         background: profile.background.trim(),
         interests: profile.interests.trim(),
       });
+
+      setSubmittedBackground(profile.background.trim());
 
       setMatches(result.recommendations);
 
@@ -577,6 +581,7 @@ function App() {
                 <CareerDetails
                   key={selectedCareer.occupation_code}
                   career={selectedCareer}
+                  professionalBackground={submittedBackground}
                   reportedSkills={reportedSkills}
                   learningGoals={learningGoals}
                   onReportedSkillsChange={setReportedSkills}

@@ -9,6 +9,7 @@ import joblib
 import pandas as pd
 
 from sentence_transformers import SentenceTransformer
+from career_intelligence.skills import profile_context
 
 from career_intelligence.retrieval import (
     tfidf_matcher,
@@ -292,10 +293,15 @@ class CareerService:
         self,
         queries,
         occupation_code=None,
-        top_k=5
+        top_k=5,
+        professional_background=None
     ):
 
         queries = clean_terms(queries)
+
+        professional_background = (
+            professional_background or ""
+        ).strip()
 
         if not 1 <= top_k <= 30:
             raise ValueError("Invalid top_k value.")
@@ -306,15 +312,72 @@ class CareerService:
         ):
             raise ValueError("Unknown occupation code.")
 
+        # Prevent combining two context strategies
+        # until their combined performance is evaluated.
+        if occupation_code and professional_background:
+            raise ValueError(
+                "Choose either occupational context "
+                "or professional background."
+            )
+
         if not queries:
             return []
 
+        # Identify the normalization strategy.
+        if professional_background:
+            context_mode = "professional_background"
+
+        elif occupation_code:
+            context_mode = "occupation"
+
+        else:
+            context_mode = "activity_only"
+
+        # Generate query embeddings.
         with self._lock:
 
-            vectors, _ = semantic_matcher.embed_documents(
-                self.transformer,
-                queries
-            )
+            if professional_background:
+
+                contextual_queries = [
+                    profile_context.build_contextual_query(
+                        query,
+                        professional_background
+                    )
+                    for query in queries
+                ]
+
+                # Embed original and contextualized
+                # queries in a single batch.
+                all_vectors, _ = (
+                    semantic_matcher.embed_documents(
+                        self.transformer,
+                        queries + contextual_queries
+                    )
+                )
+
+                count = len(queries)
+
+                activity_vectors = all_vectors[:count]
+                contextual_vectors = all_vectors[count:]
+
+                vectors = (
+                    profile_context.blend_query_embeddings(
+                        activity_vectors,
+                        contextual_vectors,
+                        context_weight=(
+                            profile_context.DEFAULT_CONTEXT_WEIGHT
+                        )
+                    )
+                )
+
+            else:
+
+                vectors, _ = (
+                    semantic_matcher.embed_documents(
+                        self.transformer,
+                        queries
+                    )
+                )
 
         suggestions = []
 
@@ -336,6 +399,7 @@ class CareerService:
             suggestions.append({
                 "query": query,
                 "occupation_context": occupation_code,
+                "context_mode": context_mode,
                 "requires_confirmation": True,
                 "suggestions": to_records(ranked)
             })

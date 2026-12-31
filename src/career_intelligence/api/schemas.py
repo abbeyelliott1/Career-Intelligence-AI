@@ -7,7 +7,8 @@ from pydantic import (
     ConfigDict,
     Field,
     StringConstraints,
-    field_validator
+    field_validator,
+    model_validator
 )
 
 from career_intelligence.recommendations import career_readiness
@@ -85,7 +86,6 @@ class RecommendationRequest(APIRequest):
 
         return value
 
-
 class SkillNormalizationRequest(APIRequest):
 
     queries: list[SkillTerm] = Field(
@@ -95,12 +95,27 @@ class SkillNormalizationRequest(APIRequest):
 
     occupation_code: OccupationCode | None = None
 
+    professional_background: ProfileText | None = None
+
     top_k: int = Field(
         default=5,
         ge=1,
         le=30
     )
 
+    @model_validator(mode="after")
+    def validate_context(self):
+
+        if (
+            self.occupation_code
+            and self.professional_background
+        ):
+            raise ValueError(
+                "Choose either occupational context "
+                "or professional background."
+            )
+
+        return self
 
 class SkillAssessmentRequest(APIRequest):
 
@@ -245,11 +260,18 @@ class RecommendationResponse(BaseModel):
 class CompetencySuggestion(BaseModel):
 
     query: str
+
     occupation_context: str | None = None
+
+    context_mode: Literal[
+        "activity_only",
+        "occupation",
+        "professional_background"
+    ] = "activity_only"
+
     requires_confirmation: bool
 
     suggestions: list[dict[str, Any]]
-
 
 class SkillNormalizationResponse(BaseModel):
 

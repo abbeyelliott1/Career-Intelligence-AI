@@ -3,7 +3,7 @@
 import numpy as np
 
 
-DEFAULT_CONTEXT_WEIGHT = 0.35
+DEFAULT_CONTEXT_WEIGHT = 0.65
 
 
 def build_contextual_query(
