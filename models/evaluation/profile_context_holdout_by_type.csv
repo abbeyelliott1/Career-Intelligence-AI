@@ -1,0 +1,7 @@
+Case_Type,Context_Weight,Hit@5,Anchor_Recall@5,MRR@5
+Ambiguous,0.0,0.625,0.3958333333333333,0.40625
+Ambiguous,0.65,1.0,0.4791666666666667,0.6979166666666666
+Conflicting Background,0.0,1.0,1.0,1.0
+Conflicting Background,0.65,1.0,1.0,0.75
+Exact Label,0.0,1.0,1.0,1.0
+Exact Label,0.65,1.0,1.0,1.0
